@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CREMA-D 人工核听评分与多模型对比工作台</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand">
+        <span class="brand-badge">任务书 §6.3 &amp; §6.4</span>
+        <h1>细粒度语音理解 · 人工核听评分工作台</h1>
+      </div>
+      <div class="run-picker">
+        <label for="runSelect">评测目录</label>
+        <select id="runSelect"></select>
+      </div>
+    </div>
+
+    <div class="topbar-center">
+      <div class="view-tabs" role="tablist">
+        <button class="tab-btn active" data-view="audit" type="button">逐条核听打分</button>
+        <button class="tab-btn" data-view="summary" type="button">统计汇总与任务书指标</button>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <button id="blindToggleBtn" class="btn btn-outline" type="button" title="快捷键 R：隐藏真实情绪与原文件名，避免先入为主">
+        <span class="dot-indicator" id="blindDot"></span>
+        <span id="blindLabel">盲听模式：关</span>
+      </button>
+      <a id="exportCsvLink" class="btn btn-secondary" href="/api/export/csv">导出 CSV</a>
+      <a id="exportJsonLink" class="btn btn-secondary" href="/api/export/json">导出 JSON</a>
+      <span id="saveBadge" class="save-badge">已同步</span>
+    </div>
+  </header>
+
+  <section class="scope-bar">
+    <div class="scope-pills" id="scopePills">
+      <button class="pill active" data-scope="audit24" type="button">24条声学核听集 (§6.4)</button>
+      <button class="pill" data-scope="all" type="button">全部 120 条</button>
+      <button class="pill" data-scope="groups" type="button">同句异情绪 3 组 (§6.3)</button>
+      <button class="pill" data-scope="disagree" type="button">分歧 / 无效输出样本</button>
+      <button class="pill" data-scope="featured" type="button">已标典型案例</button>
+    </div>
+    <div class="progress-wrap">
+      <span id="progressText">加载中...</span>
+      <div class="progress-track">
+        <div id="progressBar" class="progress-fill" style="width: 0%"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- View 1: Audit Workbench -->
+  <main id="auditView" class="workbench">
+    <aside class="sidebar">
+      <div class="sidebar-filters">
+        <input id="searchInput" class="input" type="search" placeholder="搜索 ID / 台词 (如 s012)" />
+        <div class="filter-row">
+          <select id="emotionFilter" class="select-sm">
+            <option value="all">全部情绪</option>
+          </select>
+          <select id="intensityFilter" class="select-sm">
+            <option value="all">全部强度</option>
+          </select>
+          <select id="statusFilter" class="select-sm">
+            <option value="all">全部状态</option>
+            <option value="unscored">未评完</option>
+            <option value="scored">已评完</option>
+          </select>
+        </div>
+      </div>
+      <div class="sample-count-bar" id="sampleCountBar">0 条样本</div>
+      <div id="sampleList" class="sample-list"></div>
+    </aside>
+
+    <section class="main-panel" id="mainPanel">
+      <div class="empty-state" id="emptyState" style="display:none;">
+        当前筛选条件下没有样本，请切换范围或清空过滤条件。
+      </div>
+
+      <div id="clipWorkspace">
+        <!-- Audio & Context Card -->
+        <div class="card clip-card">
+          <div class="clip-header">
+            <div class="clip-title-row">
+              <h2 id="clipIdTitle">s001</h2>
+              <span id="clipMetaTags" class="meta-tags"></span>
+              <span id="truthBadgeWrap" class="truth-wrap"></span>
+            </div>
+            <div class="clip-nav-actions">
+              <button id="prevBtn" class="btn btn-sm btn-outline" type="button" title="快捷键 ←">← 上一条</button>
+              <button id="nextBtn" class="btn btn-sm btn-outline" type="button" title="快捷键 →">下一条 →</button>
+            </div>
+          </div>
+
+          <div class="sentence-banner">
+            <span class="sentence-label">朗读台词</span>
+            <span id="sentenceText" class="sentence-quote">""</span>
+            <span id="origFilename" class="orig-filename"></span>
+          </div>
+
+          <!-- Audio Player + Waveform -->
+          <div class="audio-box">
+            <div class="audio-controls">
+              <button id="playPauseBtn" class="btn btn-primary" type="button" title="快捷键 Space">▶ 播放</button>
+              <button id="replayBtn" class="btn btn-sm btn-outline" type="button" title="快捷键 A">↺ 重播</button>
+              <div class="speed-group" id="speedGroup">
+                <button class="speed-btn" data-rate="0.75" type="button">0.75x</button>
+                <button class="speed-btn active" data-rate="1" type="button">1.0x</button>
+                <button class="speed-btn" data-rate="1.25" type="button">1.25x</button>
+              </div>
+              <label class="loop-label">
+                <input id="loopCheckbox" type="checkbox" /> 循环播放
+              </label>
+              <span id="timeDisplay" class="time-display">0.00s / 0.00s</span>
+            </div>
+            <div class="waveform-wrap">
+              <canvas id="waveformCanvas" height="76"></canvas>
+              <div id="waveformHint" class="waveform-hint">点击波形任意位置可跳转播放</div>
+            </div>
+            <audio id="audioEl" preload="auto"></audio>
+          </div>
+
+          <!-- Human Listener Perceived Acoustic Cues -->
+          <div class="human-obs-box">
+            <div class="human-obs-head">
+              <strong>人工核听感知记录（先听再看模型）</strong>
+              <div class="human-obs-right">
+                <label class="inline-field">
+                  <span>盲听判断情绪：</span>
+                  <select id="heardEmotionSelect" class="select-sm">
+                    <option value="">-- 未选 --</option>
+                    <option value="anger">anger (愤怒)</option>
+                    <option value="disgust">disgust (厌恶)</option>
+                    <option value="fear">fear (恐惧)</option>
+                    <option value="happy">happy (高兴)</option>
+                    <option value="neutral">neutral (平静)</option>
+                    <option value="sad">sad (悲伤)</option>
+                  </select>
+                </label>
+                <label class="featured-toggle">
+                  <input id="featuredCheckbox" type="checkbox" />
+                  <span>标记为 §6.3 典型错误/分歧案例</span>
+                </label>
+              </div>
+            </div>
+            <div class="cue-chips" id="heardCueChips"></div>
+            <input id="clipCommentInput" class="input input-sm" type="text" placeholder="记录本条语音的人工听感备注（如：前轻后重、轻微颤抖、明显气声拖长等）..." />
+          </div>
+
+          <!-- Objective Acoustic Features Reference -->
+          <details class="acoustic-details" open>
+            <summary>
+              <span>客观声学参数参考（acoustic_features_120.csv，同性别内 z-score）</span>
+              <span id="acousticWarningBadge" class="warn-badge" style="display:none;"></span>
+            </summary>
+            <div id="acousticGrid" class="acoustic-grid"></div>
+            <div class="acoustic-footnote">
+              说明：响度与停顿较稳定；F0 在极弱声/气泡音下可能出现 pYIN 跟踪失败（0 Hz），语速为能量包络波峰近似值，请以实际听感为准。
+            </div>
+          </details>
+        </div>
+
+        <!-- Model Evidence Cards -->
+        <div class="section-header">
+          <h3>各模型预测与声学证据评分（依据任务书 §6.4：0=不符 / 1=笼统 / 2=具体且吻合）</h3>
+          <div class="section-actions">
+            <button id="toggleRefHintBtn" class="btn btn-sm btn-outline" type="button">显示现有初评参考</button>
+          </div>
+        </div>
+        <div id="modelCardsGrid" class="model-cards-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- View 2: Summary & Taskbook Metrics -->
+  <main id="summaryView" class="summary-view" style="display:none;">
+    <div class="summary-container">
+      <div class="card">
+        <div class="card-head">
+          <h2>1. 人工声学证据核听评分汇总（任务书 §6.4）</h2>
+          <span id="summaryAuditMeta" class="muted"></span>
+        </div>
+        <div id="humanAuditSummaryTable"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2>2. 模型整体分类与工程指标（任务书 §6.1 &amp; §6.2）</h2>
+          <span class="muted">闭源模型文件放入 predictions 目录后自动合并显示</span>
+        </div>
+        <div id="overallMetricsTable"></div>
+      </div>
+
+      <div class="two-col-cards">
+        <div class="card">
+          <div class="card-head">
+            <h2>3. 六类情绪 F1 明细（任务书 §6.1）</h2>
+          </div>
+          <div id="perEmotionTable"></div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <h2>4. 不同情绪强度准确率（Unspecified 单列，任务书 §6.3）</h2>
+          </div>
+          <div id="intensityMetricsTable"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2>5. 已标记的 §6.3 典型错误 / 分歧案例清单</h2>
+        </div>
+        <div id="featuredCasesList"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="shortcut-bar">
+    <span>快捷键：</span>
+    <kbd>Space</kbd> 播放/暂停 ·
+    <kbd>A</kbd> 重播 ·
+    <kbd>←</kbd>/<kbd>→</kbd> 上/下一条 ·
+    <kbd>R</kbd> 切换盲听模式 ·
+    <span>数据自动保存至 <code>&lt;run&gt;/human_audit/</code></span>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
