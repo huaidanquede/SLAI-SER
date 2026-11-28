@@ -1,0 +1,7 @@
+﻿model,available,reviewed,score_0,score_1,score_2,mean_score,status
+GPT-Audio-1.5,19,0,0,0,0,,待人工核听
+Gemini 3.8 Flash,24,0,0,0,0,,待人工核听
+Qwen2.5-Omni-7B,0,0,0,0,0,,无评测结果
+MiniCPM-o 2.6,0,0,0,0,0,,无评测结果
+Qwen3.8-Omni-Flash,24,0,0,0,0,,待人工核听
+emotion2vec_plus_base,0,0,0,0,0,,分类器不输出文字

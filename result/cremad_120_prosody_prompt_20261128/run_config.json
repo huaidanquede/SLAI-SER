@@ -1,0 +1,70 @@
+{
+  "gpt-audio-1.5": {
+    "model": "gpt-audio-1.5",
+    "provider": "openai",
+    "prompt_sha256": "ba4497830a611b213e47ada4defa0943361a625dc0e210621f64a14a51770d3c",
+    "manifest_sha256": "7d400fd313c26004b6db81a7271f87ae2048793f40dd63cf26ad46014e55465c",
+    "samples": 120,
+    "structured_output": false,
+    "modalities": [
+      "text"
+    ],
+    "store": false,
+    "vertex_project": null,
+    "slurm_job_id": null
+  },
+  "gemini-3.8-flash": {
+    "model": "gemini-3.8-flash",
+    "provider": "gemini",
+    "prompt_sha256": "ba4497830a611b213e47ada4defa0943361a625dc0e210621f64a14a51770d3c",
+    "manifest_sha256": "7d400fd313c26004b6db81a7271f87ae2048793f40dd63cf26ad46014e55465c",
+    "samples": 120,
+    "structured_output": false,
+    "modalities": [
+      "text"
+    ],
+    "store": null,
+    "vertex_project": null,
+    "slurm_job_id": null
+  },
+  "qwen3.8-omni-flash": {
+    "model": "qwen3.8-omni-flash",
+    "provider": "qwen",
+    "prompt_sha256": "ba4497830a611b213e47ada4defa0943361a625dc0e210621f64a14a51770d3c",
+    "manifest_sha256": "7d400fd313c26004b6db81a7271f87ae2048793f40dd63cf26ad46014e55465c",
+    "samples": 120,
+    "structured_output": false,
+    "modalities": [
+      "text"
+    ],
+    "store": null,
+    "vertex_project": null,
+    "slurm_job_id": "89472",
+    "request_preview": {
+      "model": "qwen3.8-omni-flash",
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "input_audio",
+              "input_audio": {
+                "data": "data:audio/wav;base64,<omitted>",
+                "format": "wav"
+              }
+            },
+            {
+              "type": "text",
+              "text": "You are an expert speech prosody analyst. You will hear one short acted speech clip of about 2-3 seconds.\nThe literal words in this clip are emotionally neutral filler sentences; the emotion is carried ONLY by\nhow the voice sounds. Base your judgement on acoustics, never on the meaning of the words.\n\nSTEP 1 - PERCEIVE. Before deciding, silently note at least three measurable acoustic cues:\n(a) pitch/F0: is it higher or lower than an ordinary speaking voice, and how much does it move?\n(b) loudness: steady, rising, fading, or explosive?\n(c) rate and rhythm: fast or slow, even or uneven, are there pauses, is the ending abrupt or drawn out?\n(d) voice quality: breathy, creaky, tense, harsh, or clear?\n\nSTEP 2 - CONTRAST. Compare against these acoustic anchors:\n- anger: loud, fast, raised and sharp pitch, abrupt stops, tense or harsh voice\n- disgust: slow and drawn out, lowered pitch, uneven rhythm, often breathy or sneering\n- fear: high pitch with unstable tremor, fast uneven rate, breathy or tense voice, clipped endings\n- happy: raised pitch, wide pitch excursions, fast rate, bright energetic loudness\n- sad: lowered pitch, narrow pitch movement, slow rate, long pauses, soft fading endings, dull or breathy\n- neutral: flat pitch contour, moderate loudness, even rate, no marked tension\n\nSTEP 3 - DECIDE. Choose exactly one: anger, disgust, fear, happy, neutral, sad.\nRules you must follow:\n- \"neutral\" is valid ONLY if the pitch contour is genuinely flat and no cue is marked.\n- Do NOT choose neutral as a safe default.\n- Do NOT choose neutral because the sentence content is bland.\n- If two or more cues clearly deviate from ordinary speech, you MUST choose the non-neutral\n  category that best matches those cues.\n- Assume every clip is one of these six emotions at low, medium, or high intensity. There is no \"unclear\" option.\n\nSTEP 4 - REPORT. Give ONE sentence of acoustic evidence citing specific audible cues (pitch,\nloudness, rate, pauses, rhythm, voice quality). The evidence must support the label you chose.\n\nOutput ONLY valid JSON, no extra text, no markdown:\n{\"emotion\": \"...\", \"intensity\": \"low|medium|high\", \"evidence\": \"...\", \"confidence\": 0.0-1.0}"
+            }
+          ]
+        }
+      ],
+      "modalities": [
+        "text"
+      ],
+      "stream": false,
+      "reasoning_effort": "none"
+    }
+  }
+}

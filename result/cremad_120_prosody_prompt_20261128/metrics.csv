@@ -1,0 +1,4 @@
+﻿model,role,samples,correct,accuracy,macro_f1,invalid,valid_json,valid_schema,mean_ms,p95_ms,latency_n,failed_attempts,api_calls,est_usd,neutral_predictions,neutral_recall,valid_intensity,explicit_strength_count,intensity_matches
+GPT-Audio-1.5,任务书,120,29,0.24166666666666667,0.23140142021720966,35,85,85,2736.725,3547,120,1,164,0.40319,1,0.0,85,75,23
+Gemini 3.8 Flash,任务书,120,40,0.3333333333333333,0.3044235265165498,0,120,120,5753.658333333334,8140,120,0,121,0.15937425,15,0.2,120,75,32
+Qwen3.8-Omni-Flash,补充 API 参照,120,49,0.4083333333333333,0.3972201714449777,0,120,120,1947.2,2813,120,0,120,,22,0.25,120,75,33
