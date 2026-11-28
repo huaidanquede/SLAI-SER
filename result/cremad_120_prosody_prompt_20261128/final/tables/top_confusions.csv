@@ -1,0 +1,7 @@
+﻿model,true_emotion,pred_emotion,count
+GPT-Audio-1.5,neutral,sad,12
+GPT-Audio-1.5,fear,sad,11
+Gemini 3.8 Flash,neutral,sad,16
+Gemini 3.8 Flash,fear,sad,11
+Qwen3.8-Omni-Flash,neutral,sad,15
+Qwen3.8-Omni-Flash,disgust,sad,9

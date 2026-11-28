@@ -1,5 +1,7 @@
 # CREMA-D 120 条 · 韵律提示词对照实验
 
+> **[查看最终结果](final/)**。GPT 补跑后恢复到 120/120，三款 API 模型共 360 条均通过四字段校验。下方保留早期批次统计。
+
 三款 API 模型各跑 120 条，共 360 条记录。三款使用同一份新版 [提示词](prompt.txt)，输出 `emotion`、`intensity`、`evidence` 和 `confidence`。音频逐条与[仓库中的参考清单](../../data/cremad_eval_120_balanced/reference.csv)核对 SHA-256。每次只发送 WAV 和统一提示词。
 
 | 模型 | 新版 Accuracy | 新版 Macro-F1 | 合规输出 | 平均 / P95 | 请求尝试 | 费用估算 |

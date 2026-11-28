@@ -1,0 +1,10 @@
+﻿group,actor_id,sentence_id,model,samples,correct,distinct_predictions,neutral_predictions
+group_01,1059,TSI,GPT-Audio-1.5,6,2,3,0
+group_01,1059,TSI,Gemini 3.8 Flash,6,4,4,0
+group_01,1059,TSI,Qwen3.8-Omni-Flash,6,4,4,0
+group_02,1079,DFA,GPT-Audio-1.5,6,1,1,0
+group_02,1079,DFA,Gemini 3.8 Flash,6,3,3,3
+group_02,1079,DFA,Qwen3.8-Omni-Flash,6,2,2,4
+group_03,1061,MTI,GPT-Audio-1.5,6,1,1,0
+group_03,1061,MTI,Gemini 3.8 Flash,6,2,2,0
+group_03,1061,MTI,Qwen3.8-Omni-Flash,6,2,3,0

@@ -1,0 +1,19 @@
+﻿model,true_emotion,anger,disgust,fear,happy,neutral,sad,INVALID
+GPT-Audio-1.5,anger,6,0,0,10,0,4,0
+GPT-Audio-1.5,disgust,3,0,1,7,1,8,0
+GPT-Audio-1.5,fear,2,0,5,2,0,11,0
+GPT-Audio-1.5,happy,2,0,1,12,0,5,0
+GPT-Audio-1.5,neutral,0,0,2,5,1,12,0
+GPT-Audio-1.5,sad,0,1,1,3,2,13,0
+Gemini 3.8 Flash,anger,5,1,0,7,4,3,0
+Gemini 3.8 Flash,disgust,1,3,1,2,3,10,0
+Gemini 3.8 Flash,fear,1,0,3,4,1,11,0
+Gemini 3.8 Flash,happy,1,0,2,7,2,8,0
+Gemini 3.8 Flash,neutral,0,0,0,0,4,16,0
+Gemini 3.8 Flash,sad,0,0,1,0,1,18,0
+Qwen3.8-Omni-Flash,anger,7,1,3,3,6,0,0
+Qwen3.8-Omni-Flash,disgust,0,5,2,0,4,9,0
+Qwen3.8-Omni-Flash,fear,0,0,11,1,0,8,0
+Qwen3.8-Omni-Flash,happy,0,2,5,4,6,3,0
+Qwen3.8-Omni-Flash,neutral,0,0,0,0,5,15,0
+Qwen3.8-Omni-Flash,sad,0,0,2,0,1,17,0

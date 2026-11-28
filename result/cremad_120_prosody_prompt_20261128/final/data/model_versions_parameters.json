@@ -1,0 +1,51 @@
+{
+  "prompt_sha256": "ba4497830a611b213e47ada4defa0943361a625dc0e210621f64a14a51770d3c",
+  "manifest_sha256": "7d400fd313c26004b6db81a7271f87ae2048793f40dd63cf26ad46014e55465c",
+  "models": {
+    "GPT-Audio-1.5": {
+      "model": "gpt-audio-1.5",
+      "provider": "openai",
+      "samples": 120,
+      "structured_output": false,
+      "modalities": [
+        "text"
+      ],
+      "store": false,
+      "returned_versions": {
+        "gpt-audio-1.5": 120
+      },
+      "selected_content_order_totals": {
+        "audio_then_text": 97,
+        "text_then_audio": 23
+      }
+    },
+    "Gemini 3.8 Flash": {
+      "model": "gemini-3.8-flash",
+      "provider": "gemini",
+      "samples": 120,
+      "structured_output": false,
+      "modalities": [
+        "text"
+      ],
+      "store": null,
+      "returned_versions": {
+        "gemini-3.8-flash": 120
+      }
+    },
+    "Qwen3.8-Omni-Flash": {
+      "model": "qwen3.8-omni-flash",
+      "provider": "qwen",
+      "samples": 120,
+      "structured_output": false,
+      "modalities": [
+        "text"
+      ],
+      "store": null,
+      "returned_versions": {
+        "qwen3.8-omni-flash": 120
+      },
+      "reasoning_effort": "none",
+      "stream": false
+    }
+  }
+}

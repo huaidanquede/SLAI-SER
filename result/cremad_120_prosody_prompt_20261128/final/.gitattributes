@@ -1,0 +1,2 @@
+/data/prompt.txt text eol=lf
+/data/inference.jsonl text eol=lf
