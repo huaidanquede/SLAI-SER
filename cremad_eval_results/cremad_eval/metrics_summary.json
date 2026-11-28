@@ -1,0 +1,60 @@
+{
+  "dataset": "CREMA-D",
+  "model": "/share/home/yuan/.cache/modelscope/models/iic--emotion2vec_plus_base/snapshots/master",
+  "test_samples": 7442,
+  "WAF": 0.86701290830655,
+  "WA": 0.8671056167696856,
+  "UA": 0.8699569405107352,
+  "Macro-F1": 0.8667005493018878,
+  "out_of_set_predictions": 10,
+  "metric_definitions": {
+    "WAF": "support-weighted F1 over the six CREMA-D classes",
+    "WA": "utterance accuracy after mapping non-CREMA predictions to out_of_set",
+    "UA": "mean recall over the six CREMA-D classes",
+    "Macro-F1": "unweighted mean F1 over the six CREMA-D classes"
+  },
+  "per_class": [
+    {
+      "label": "angry",
+      "precision": 0.9025110782865583,
+      "recall": 0.9614476789929189,
+      "f1": 0.931047619047619,
+      "support": 1271
+    },
+    {
+      "label": "disgusted",
+      "precision": 0.9267399267399268,
+      "recall": 0.7962234461054288,
+      "f1": 0.8565382987727465,
+      "support": 1271
+    },
+    {
+      "label": "fearful",
+      "precision": 0.9327983951855566,
+      "recall": 0.7317073170731707,
+      "f1": 0.8201058201058201,
+      "support": 1271
+    },
+    {
+      "label": "happy",
+      "precision": 0.9459677419354838,
+      "recall": 0.9228953579858379,
+      "f1": 0.9342891278375149,
+      "support": 1271
+    },
+    {
+      "label": "neutral",
+      "precision": 0.7536945812807881,
+      "recall": 0.985280588776449,
+      "f1": 0.854066985645933,
+      "support": 1087
+    },
+    {
+      "label": "sad",
+      "precision": 0.7868975903614458,
+      "recall": 0.8221872541306058,
+      "f1": 0.804155444401693,
+      "support": 1271
+    }
+  ]
+}

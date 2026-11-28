@@ -1,0 +1,69 @@
+seed: 42
+
+data:
+  csv_path: data/MER-Caption/track2_train_mercaption.csv
+  test_csv_path: data/MER-Caption/track2_test.csv
+  exclude_test_ids_from_train: true
+  caption_csv_path: data/MER-Caption/track3_train_mercaption.csv
+  caption_id_column: name
+  video_dir: data/MER-Caption/videos
+  audio_dir: data/MER-Caption/audio
+  split_file: null
+  split_column: split
+  id_column: names
+  test_id_column: name
+  label_column: openset
+  caption_column: reason
+  audio_column: audio_path
+  max_duration_sec: 10.0
+  sample_rate: 16000
+  num_workers: 2
+  pin_memory: true
+  split_ratios: [0.8, 0.1, 0.1]
+  validation_ratio: 0.1
+  split_seed: 42
+
+labels:
+  mode: multi
+  min_train_support: 20
+
+model:
+  model_name: iic/emotion2vec_base
+  local_path: null
+  backend: funasr
+  hub: ms
+  embedding_dim: 768
+  frame_rate_hz: 50
+  freeze_backbone: true
+  unfreeze_last_n: 0
+  dropout: 0.4
+
+train:
+  epochs: 25
+  early_stopping_patience: 5
+  batch_size: 8
+  feature_batch_size: 8
+  learning_rate: 0.0001
+  weight_decay: 0.0005
+  threshold_mode: global
+  threshold_min_class_support: 10
+  positive_weight_max: 3.0
+  amp: true
+  grad_clip_norm: 5.0
+  class_weighted_loss: true
+  output_dir: outputs
+  checkpoint_name: best.pt
+  log_name: train_log.csv
+
+evidence:
+  window_sec: 1.5
+  export_attention_weights: true
+  top_n_correct: 20
+  top_n_errors: 20
+  export_clips: false
+  clips_dir: outputs/audit_clips
+
+demo:
+  window_sec: 3.0
+  update_interval_sec: 1.0
+  silence_dbfs: -50.0

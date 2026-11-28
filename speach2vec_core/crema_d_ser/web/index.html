@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>语音情绪识别 · emotion2vec</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header class="heading">
+      <div>
+        <p class="model" id="model">正在连接模型</p>
+        <h1>语音情绪识别</h1>
+      </div>
+      <span class="badge" id="badge" data-state="idle">连接中</span>
+    </header>
+
+    <section class="control" aria-label="音频输入">
+      <div class="input-options">
+        <button type="button" id="mic" aria-pressed="false" disabled>开始麦克风识别</button>
+        <div class="file-controls">
+          <label for="audio-file">音频文件</label>
+          <input type="file" id="audio-file" accept="audio/*,.wav,.mp3,.flac,.m4a,.ogg,.opus,.webm" aria-describedby="upload-hint" disabled>
+          <button type="button" class="secondary" id="classify-file" disabled>识别音频</button>
+        </div>
+      </div>
+      <p id="upload-hint" hidden></p>
+      <audio id="playback" controls preload="metadata" aria-label="播放所选音频" hidden></audio>
+      <p id="status" role="status">正在读取模型与推理窗口。</p>
+    </section>
+
+    <div class="dashboard">
+      <section class="panel prediction" aria-labelledby="prediction-title">
+        <h2 id="prediction-title">当前预测</h2>
+        <div id="result" class="result">—</div>
+        <ul id="scores" class="scores" aria-label="各类模型概率"></ul>
+      </section>
+
+      <section class="panel signals" aria-labelledby="wave-title">
+        <div class="section-heading">
+          <h2 id="wave-title">语音波形</h2>
+          <span id="latency">—</span>
+        </div>
+        <canvas id="waveform" aria-label="最近一个推理窗口的音频波形"></canvas>
+        <div class="section-heading attention-heading">
+          <h2 id="feature-title">短时能量</h2>
+          <span id="feature-detail">—</span>
+        </div>
+        <canvas id="feature" aria-labelledby="feature-title feature-detail"></canvas>
+        <div class="time-axis"><span>0 s</span><span id="duration">—</span></div>
+        <p class="hint" id="feature-hint"></p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
