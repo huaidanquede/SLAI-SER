@@ -1,0 +1,8 @@
+true_label,angry,disgusted,fearful,happy,neutral,sad,out_of_set
+angry,1222,14,5,7,20,2,1
+disgusted,81,1012,15,16,64,82,1
+fearful,23,32,930,28,70,185,3
+happy,21,7,9,1173,50,7,4
+neutral,2,0,1,6,1071,7,0
+sad,5,27,37,10,146,1045,1
+out_of_set,0,0,0,0,0,0,0
