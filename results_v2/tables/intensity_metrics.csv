@@ -1,0 +1,17 @@
+model,subset,intensity,num_samples,accuracy,macro_f1
+Qwen2.5-Omni-7B,all_6_emotions,Low,25,0.12,0.1587
+Qwen2.5-Omni-7B,all_6_emotions,Medium,25,0.12,0.181
+Qwen2.5-Omni-7B,all_6_emotions,High,25,0.24,0.3222
+Qwen2.5-Omni-7B,all_6_emotions,Unspecified,45,0.4889,0.2016
+Qwen2.5-Omni-7B,expressive_5_emotions_no_neutral,Low,25,0.12,0.1587
+Qwen2.5-Omni-7B,expressive_5_emotions_no_neutral,Medium,25,0.12,0.181
+Qwen2.5-Omni-7B,expressive_5_emotions_no_neutral,High,25,0.24,0.3222
+Qwen2.5-Omni-7B,expressive_5_emotions_no_neutral,Unspecified,25,0.08,0.1016
+MiniCPM-o 2.6,all_6_emotions,Low,25,0.0,0.0
+MiniCPM-o 2.6,all_6_emotions,Medium,25,0.04,0.0667
+MiniCPM-o 2.6,all_6_emotions,High,25,0.04,0.0667
+MiniCPM-o 2.6,all_6_emotions,Unspecified,45,0.4667,0.1551
+MiniCPM-o 2.6,expressive_5_emotions_no_neutral,Low,25,0.0,0.0
+MiniCPM-o 2.6,expressive_5_emotions_no_neutral,Medium,25,0.04,0.0667
+MiniCPM-o 2.6,expressive_5_emotions_no_neutral,High,25,0.04,0.0667
+MiniCPM-o 2.6,expressive_5_emotions_no_neutral,Unspecified,25,0.04,0.0571

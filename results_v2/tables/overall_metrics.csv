@@ -1,0 +1,3 @@
+model,num_samples,accuracy,macro_precision,macro_recall,macro_f1,valid_json_count,invalid_json_count,valid_json_rate,strict_no_fence_json_rate,latency_mean_ms,latency_p50_ms,latency_p95_ms,mean_confidence,mean_confidence_correct,mean_confidence_wrong
+Qwen2.5-Omni-7B,120,0.2833,0.4825,0.2833,0.2269,114,6,0.95,1.0,1253.05,1264.32,1367.73,0.7925,0.7824,0.7965
+MiniCPM-o 2.6,120,0.1917,0.3648,0.1917,0.0991,112,8,0.9333,1.0,1247.58,1235.58,1393.9,0.8017,0.8043,0.801

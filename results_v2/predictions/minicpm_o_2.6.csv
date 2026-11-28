@@ -1,0 +1,601 @@
+sample_id,model_name,pred_emotion,true_emotion,evidence,confidence,valid,latency,raw_output,strict_no_fence_json,error_type,error_detail
+s001,MiniCPM-o 2.6,neutral,sad,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1371.05,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s002,MiniCPM-o 2.6,INVALID,anger,Loud and forceful speech with a raised pitch,0.9,False,1439.84,"{
+""emotion"": ""angry"",
+""evidence"": ""Loud and forceful speech with a raised pitch"",
+""confidence"": 0.9
+}",True,invalid_emotion_label,Invalid emotion value: 'angry'
+s003,MiniCPM-o 2.6,neutral,fear,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1298.97,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s004,MiniCPM-o 2.6,neutral,neutral,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1234.74,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s005,MiniCPM-o 2.6,neutral,disgust,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1337.47,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s006,MiniCPM-o 2.6,neutral,anger,The speaker's tone is neutral and the pitch is steady.,0.8,True,1134.89,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and the pitch is steady."",
+""confidence"": 0.8
+}",True,,
+s007,MiniCPM-o 2.6,neutral,disgust,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1379.53,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s008,MiniCPM-o 2.6,INVALID,fear,Rising pitch and forceful speech rate,0.8,False,1186.91,"{
+""emotion"": ""angry"",
+""evidence"": ""Rising pitch and forceful speech rate"",
+""confidence"": 0.8
+}",True,invalid_emotion_label,Invalid emotion value: 'angry'
+s009,MiniCPM-o 2.6,neutral,fear,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1245.91,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s010,MiniCPM-o 2.6,neutral,happy,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1170.34,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s011,MiniCPM-o 2.6,neutral,happy,The tone is neutral and the pitch is steady.,0.8,True,1146.61,"{
+""emotion"": ""neutral"",
+""evidence"": ""The tone is neutral and the pitch is steady."",
+""confidence"": 0.8
+}",True,,
+s012,MiniCPM-o 2.6,neutral,sad,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1198.19,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s013,MiniCPM-o 2.6,neutral,disgust,The speaker's tone is neutral and the pitch is steady.,0.8,True,1287.17,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and the pitch is steady."",
+""confidence"": 0.8
+}",True,,
+s014,MiniCPM-o 2.6,INVALID,anger,Rising pitch and forceful speech rate indicate anger.,0.8,False,1173.31,"{
+""emotion"": ""angry"",
+""evidence"": ""Rising pitch and forceful speech rate indicate anger."",
+""confidence"": 0.8
+}",True,invalid_emotion_label,Invalid emotion value: 'angry'
+s015,MiniCPM-o 2.6,neutral,disgust,The speaker's tone is neutral and there are no significant changes in pitch or loudness.,0.8,True,1292.31,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there are no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s016,MiniCPM-o 2.6,neutral,sad,The speaker has a calm and steady pitch with a moderate speech rate.,0.8,True,1393.86,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker has a calm and steady pitch with a moderate speech rate."",
+""confidence"": 0.8
+}",True,,
+s017,MiniCPM-o 2.6,neutral,fear,Speech with a neutral pitch and moderate loudness.,0.8,True,1326.31,"{
+""emotion"": ""neutral"",
+""evidence"": ""Speech with a neutral pitch and moderate loudness."",
+""confidence"": 0.8
+}",True,,
+s018,MiniCPM-o 2.6,neutral,disgust,"The pitch and loudness of the voice are neutral, with a steady speech rate.",0.8,True,1197.65,"{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch and loudness of the voice are neutral, with a steady speech rate."",
+""confidence"": 0.8
+}",True,,
+s019,MiniCPM-o 2.6,neutral,disgust,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1125.67,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s020,MiniCPM-o 2.6,neutral,sad,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1213.76,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s021,MiniCPM-o 2.6,INVALID,fear,Rising pitch and forceful speech rate,0.8,False,1128.29,"{
+""emotion"": ""angry"",
+""evidence"": ""Rising pitch and forceful speech rate"",
+""confidence"": 0.8
+}",True,invalid_emotion_label,Invalid emotion value: 'angry'
+s022,MiniCPM-o 2.6,neutral,happy,The speaker's tone is neutral with a steady pitch and moderate loudness.,0.8,True,1235.47,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral with a steady pitch and moderate loudness."",
+""confidence"": 0.8
+}",True,,
+s023,MiniCPM-o 2.6,happy,anger,Upbeat and excited speech with a rising pitch at the end of the sentence.,0.8,True,1191.86,"{
+""emotion"": ""happy"",
+""evidence"": ""Upbeat and excited speech with a rising pitch at the end of the sentence."",
+""confidence"": 0.8
+}",True,,
+s024,MiniCPM-o 2.6,neutral,sad,The speaker has a calm and steady pitch with a moderate speech rate.,0.8,True,1271.12,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker has a calm and steady pitch with a moderate speech rate."",
+""confidence"": 0.8
+}",True,,
+s025,MiniCPM-o 2.6,happy,happy,Slight increase in pitch and a cheerful tone of voice.,0.8,True,1179.15,"{
+""emotion"": ""happy"",
+""evidence"": ""Slight increase in pitch and a cheerful tone of voice."",
+""confidence"": 0.8
+}",True,,
+s026,MiniCPM-o 2.6,neutral,sad,"The speaker's voice is calm and steady, with no significant changes in pitch or loudness.",0.8,True,1382.27,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's voice is calm and steady, with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s027,MiniCPM-o 2.6,neutral,disgust,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1235.38,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s028,MiniCPM-o 2.6,INVALID,fear,"Squeaky, high-pitched voice with abrupt, forceful speech rate.",0.8,False,1324.41,"{
+""emotion"": ""angry"",
+""evidence"": ""Squeaky, high-pitched voice with abrupt, forceful speech rate."",
+""confidence"": 0.8
+}",True,invalid_emotion_label,Invalid emotion value: 'angry'
+s029,MiniCPM-o 2.6,neutral,sad,The pitch is steady and the speech rate is moderate.,0.8,True,1053.02,"{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch is steady and the speech rate is moderate."",
+""confidence"": 0.8
+}",True,,
+s030,MiniCPM-o 2.6,neutral,sad,The speaker's voice is steady and there are no significant changes in pitch or loudness.,0.8,True,1330.23,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's voice is steady and there are no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s031,MiniCPM-o 2.6,neutral,disgust,"The speaker's tone is neutral and steady, with no significant changes in pitch or loudness.",0.8,True,1460.97,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and steady, with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s032,MiniCPM-o 2.6,neutral,sad,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1207.98,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s033,MiniCPM-o 2.6,neutral,fear,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1258.13,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s034,MiniCPM-o 2.6,neutral,happy,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1175.16,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s035,MiniCPM-o 2.6,neutral,anger,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1219.9,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s036,MiniCPM-o 2.6,neutral,fear,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1192.37,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s037,MiniCPM-o 2.6,neutral,fear,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1296.15,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s038,MiniCPM-o 2.6,INVALID,anger,Raised pitch and forceful loudness,0.8,False,1161.12,"{
+""emotion"": ""angry"",
+""evidence"": ""Raised pitch and forceful loudness"",
+""confidence"": 0.8
+}",True,invalid_emotion_label,Invalid emotion value: 'angry'
+s039,MiniCPM-o 2.6,neutral,neutral,Monotone speech with no significant changes in pitch or volume.,0.8,True,1098.57,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or volume."",
+""confidence"": 0.8
+}",True,,
+s040,MiniCPM-o 2.6,neutral,neutral,"The speaker's tone is neutral and steady, with no significant changes in pitch or loudness.",0.8,True,1357.6,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and steady, with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s041,MiniCPM-o 2.6,neutral,disgust,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1152.32,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s042,MiniCPM-o 2.6,neutral,happy,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1294.92,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s043,MiniCPM-o 2.6,neutral,happy,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1308.13,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s044,MiniCPM-o 2.6,neutral,anger,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1216.46,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s045,MiniCPM-o 2.6,neutral,sad,The voice is calm and steady with a neutral pitch and pace.,0.8,True,1253.53,"{
+""emotion"": ""neutral"",
+""evidence"": ""The voice is calm and steady with a neutral pitch and pace."",
+""confidence"": 0.8
+}",True,,
+s046,MiniCPM-o 2.6,neutral,anger,The speaker's tone is neutral and the pitch is steady.,0.8,True,1167.14,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and the pitch is steady."",
+""confidence"": 0.8
+}",True,,
+s047,MiniCPM-o 2.6,neutral,disgust,The speaker's tone is neutral with a steady pitch and moderate loudness.,0.8,True,1229.36,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral with a steady pitch and moderate loudness."",
+""confidence"": 0.8
+}",True,,
+s048,MiniCPM-o 2.6,neutral,disgust,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1280.52,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s049,MiniCPM-o 2.6,neutral,anger,"Speech is clear and at a normal rate, with no significant changes in pitch or volume.",0.8,True,1275.5,"{
+""emotion"": ""neutral"",
+""evidence"": ""Speech is clear and at a normal rate, with no significant changes in pitch or volume."",
+""confidence"": 0.8
+}",True,,
+s050,MiniCPM-o 2.6,neutral,fear,"The pitch and loudness of the voice are normal, and the speech rate is steady.",0.8,True,1337.9,"{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch and loudness of the voice are normal, and the speech rate is steady."",
+""confidence"": 0.8
+}",True,,
+s051,MiniCPM-o 2.6,INVALID,happy,Rising pitch and forceful loudness,0.8,False,1166.99,"{
+""emotion"": ""angry"",
+""evidence"": ""Rising pitch and forceful loudness"",
+""confidence"": 0.8
+}",True,invalid_emotion_label,Invalid emotion value: 'angry'
+s052,MiniCPM-o 2.6,neutral,sad,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1181.03,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s053,MiniCPM-o 2.6,neutral,neutral,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1194.81,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s054,MiniCPM-o 2.6,neutral,anger,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1332.92,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s055,MiniCPM-o 2.6,neutral,anger,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1208.7,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s056,MiniCPM-o 2.6,neutral,fear,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1127.85,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s057,MiniCPM-o 2.6,neutral,sad,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1276.81,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s058,MiniCPM-o 2.6,neutral,fear,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1206.13,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s059,MiniCPM-o 2.6,neutral,neutral,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1173.83,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s060,MiniCPM-o 2.6,neutral,fear,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1255.71,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s061,MiniCPM-o 2.6,neutral,disgust,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1300.78,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s062,MiniCPM-o 2.6,neutral,neutral,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1201.16,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s063,MiniCPM-o 2.6,neutral,anger,"The pitch and loudness of the speaker's voice are steady and consistent, indicating a neutral emotional state.",0.8,True,1453.43,"{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch and loudness of the speaker's voice are steady and consistent, indicating a neutral emotional state."",
+""confidence"": 0.8
+}",True,,
+s064,MiniCPM-o 2.6,neutral,sad,The speaker has a calm and steady pitch with a moderate speech rate.,0.8,True,1315.8,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker has a calm and steady pitch with a moderate speech rate."",
+""confidence"": 0.8
+}",True,,
+s065,MiniCPM-o 2.6,neutral,neutral,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1163.57,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s066,MiniCPM-o 2.6,neutral,anger,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1306.44,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s067,MiniCPM-o 2.6,neutral,neutral,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1184.38,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s068,MiniCPM-o 2.6,neutral,happy,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1286.66,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s069,MiniCPM-o 2.6,anger,anger,"The voice is raised and has a forceful tone, indicating strong emotion.",0.9,True,1181.73,"{
+""emotion"": ""anger"",
+""evidence"": ""The voice is raised and has a forceful tone, indicating strong emotion."",
+""confidence"": 0.9
+}",True,,
+s070,MiniCPM-o 2.6,neutral,disgust,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1274.92,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s071,MiniCPM-o 2.6,neutral,sad,The speaker's tone is neutral and there are no significant changes in pitch or volume.,0.8,True,1256.64,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there are no significant changes in pitch or volume."",
+""confidence"": 0.8
+}",True,,
+s072,MiniCPM-o 2.6,neutral,neutral,"The pitch is steady, and the speech rate is moderate.",0.8,True,1230.45,"{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch is steady, and the speech rate is moderate."",
+""confidence"": 0.8
+}",True,,
+s073,MiniCPM-o 2.6,neutral,fear,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1275.25,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s074,MiniCPM-o 2.6,neutral,happy,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1186.48,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s075,MiniCPM-o 2.6,neutral,happy,"The pitch and loudness of the speaker's voice are normal, with a steady speech rate.",0.8,True,1325.37,"{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch and loudness of the speaker's voice are normal, with a steady speech rate."",
+""confidence"": 0.8
+}",True,,
+s076,MiniCPM-o 2.6,neutral,anger,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1223.38,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s077,MiniCPM-o 2.6,neutral,sad,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1289.3,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s078,MiniCPM-o 2.6,neutral,anger,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1235.68,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s079,MiniCPM-o 2.6,neutral,anger,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1192.06,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s080,MiniCPM-o 2.6,neutral,disgust,Monotone speech with no significant changes in pitch or volume.,0.8,True,1140.22,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or volume."",
+""confidence"": 0.8
+}",True,,
+s081,MiniCPM-o 2.6,neutral,fear,Monotone speech with a steady pitch and moderate loudness.,0.8,True,1173.45,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with a steady pitch and moderate loudness."",
+""confidence"": 0.8
+}",True,,
+s082,MiniCPM-o 2.6,neutral,happy,The speaker's tone is neutral and the pitch is steady.,0.8,True,1277.88,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and the pitch is steady."",
+""confidence"": 0.8
+}",True,,
+s083,MiniCPM-o 2.6,neutral,disgust,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1196.82,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s084,MiniCPM-o 2.6,neutral,happy,The pitch is normal and the speech rate is moderate.,0.8,True,1145.9,"{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch is normal and the speech rate is moderate."",
+""confidence"": 0.8
+}",True,,
+s085,MiniCPM-o 2.6,neutral,neutral,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1150.04,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s086,MiniCPM-o 2.6,neutral,neutral,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1270.6,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s087,MiniCPM-o 2.6,neutral,fear,The speaker's tone is neutral and there are no significant changes in pitch or loudness.,0.8,True,1394.63,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there are no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s088,MiniCPM-o 2.6,fear,fear,Rising pitch and urgency in speech,0.8,True,1081.79,"{
+""emotion"": ""fear"",
+""evidence"": ""Rising pitch and urgency in speech"",
+""confidence"": 0.8
+}",True,,
+s089,MiniCPM-o 2.6,neutral,anger,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1281.26,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s090,MiniCPM-o 2.6,neutral,neutral,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1180.3,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s091,MiniCPM-o 2.6,neutral,happy,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1343.06,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s092,MiniCPM-o 2.6,neutral,happy,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1335.32,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s093,MiniCPM-o 2.6,neutral,disgust,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1121.78,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s094,MiniCPM-o 2.6,neutral,neutral,"The pitch and loudness of the speaker's voice are neutral, with a steady speech rate.",0.8,True,1386.66,"{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch and loudness of the speaker's voice are neutral, with a steady speech rate."",
+""confidence"": 0.8
+}",True,,
+s095,MiniCPM-o 2.6,neutral,anger,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1175.88,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s096,MiniCPM-o 2.6,neutral,happy,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1324.38,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s097,MiniCPM-o 2.6,neutral,neutral,The speaker's tone is neutral and there are no significant changes in pitch or loudness.,0.8,True,1332.7,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there are no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s098,MiniCPM-o 2.6,neutral,happy,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1444.16,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s099,MiniCPM-o 2.6,neutral,disgust,The speaker has a calm and steady pitch with a moderate speech rate.,0.8,True,1414.48,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker has a calm and steady pitch with a moderate speech rate."",
+""confidence"": 0.8
+}",True,,
+s100,MiniCPM-o 2.6,neutral,neutral,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1295.77,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s101,MiniCPM-o 2.6,neutral,fear,Monotone speech with a steady pitch and moderate loudness.,0.8,True,1221.55,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with a steady pitch and moderate loudness."",
+""confidence"": 0.8
+}",True,,
+s102,MiniCPM-o 2.6,neutral,neutral,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1132.34,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s103,MiniCPM-o 2.6,INVALID,disgust,Raised pitch and elongated syllables,0.8,False,1065.46,"{
+""emotion"": ""angry"",
+""evidence"": ""Raised pitch and elongated syllables"",
+""confidence"": 0.8
+}",True,invalid_emotion_label,Invalid emotion value: 'angry'
+s104,MiniCPM-o 2.6,neutral,neutral,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1188.81,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s105,MiniCPM-o 2.6,neutral,happy,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1379.71,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s106,MiniCPM-o 2.6,neutral,fear,Speech with a neutral pitch and steady rhythm.,0.8,True,1064.17,"{
+""emotion"": ""neutral"",
+""evidence"": ""Speech with a neutral pitch and steady rhythm."",
+""confidence"": 0.8
+}",True,,
+s107,MiniCPM-o 2.6,neutral,sad,The speaker has a calm and steady pitch with a moderate speech rate.,0.8,True,1266.39,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker has a calm and steady pitch with a moderate speech rate."",
+""confidence"": 0.8
+}",True,,
+s108,MiniCPM-o 2.6,neutral,happy,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1324.28,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s109,MiniCPM-o 2.6,neutral,sad,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1255.34,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s110,MiniCPM-o 2.6,neutral,disgust,"The pitch and loudness of the speaker's voice are normal, with a steady speech rate.",0.8,True,1266.39,"{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch and loudness of the speaker's voice are normal, with a steady speech rate."",
+""confidence"": 0.8
+}",True,,
+s111,MiniCPM-o 2.6,neutral,disgust,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1320.21,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s112,MiniCPM-o 2.6,neutral,sad,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1211.67,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s113,MiniCPM-o 2.6,sad,fear,Monotone speech with a slight rise in pitch at the end of the sentence.,0.8,True,1288.76,"{
+""emotion"": ""sad"",
+""evidence"": ""Monotone speech with a slight rise in pitch at the end of the sentence."",
+""confidence"": 0.8
+}",True,,
+s114,MiniCPM-o 2.6,neutral,neutral,The pitch is steady and the speech rate is moderate.,0.8,True,1197.57,"{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch is steady and the speech rate is moderate."",
+""confidence"": 0.8
+}",True,,
+s115,MiniCPM-o 2.6,neutral,happy,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1213.13,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s116,MiniCPM-o 2.6,neutral,neutral,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1136.92,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s117,MiniCPM-o 2.6,neutral,sad,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,0.8,True,1374.58,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s118,MiniCPM-o 2.6,fear,anger,Rising pitch and urgency in speech,0.8,True,1146.54,"{
+""emotion"": ""fear"",
+""evidence"": ""Rising pitch and urgency in speech"",
+""confidence"": 0.8
+}",True,,
+s119,MiniCPM-o 2.6,neutral,neutral,Monotone speech with no significant changes in pitch or loudness.,0.8,True,1376.42,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,
+s120,MiniCPM-o 2.6,neutral,sad,The speaker's tone is neutral and there are no significant changes in pitch or loudness.,0.8,True,1374.01,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there are no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}",True,,

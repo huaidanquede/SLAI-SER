@@ -1,0 +1,26 @@
+{
+  "model_name": "Qwen2.5-Omni-7B",
+  "model_path": "/mnt/vos-6d37s2q0/users/zqy/models/Qwen2.5-Omni-7B",
+  "torch_version": "2.9.1+cu128",
+  "transformers_version": "4.57.6",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "dtype": "bfloat16",
+  "attn_implementation": "sdpa",
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "return_audio": false
+  },
+  "system_prompt": "You are Qwen, a virtual human developed by the Qwen Team, Alibaba Group, capable of perceiving auditory and visual inputs, as well as generating text and speech.",
+  "user_prompt": "You are a speech audio analysis assistant. Listen to this speech audio and complete the task:\n1. Select exactly one emotion from this closed list: anger, disgust, fear, happy, neutral, sad\n2. Write one-sentence acoustic evidence: only describe audible acoustic cues such as pitch, loudness, speech rate, pauses, rhythm, voice quality.\nYOU MUST NOT use the textual content of what the speaker says as reasoning basis.\n3. Output a confidence value between 0.0 and 1.0 to represent your self-assessment certainty.\n\nYou must output ONLY valid JSON, no extra text, no markdown, no explanation.\nJSON schema:\n{\n\"emotion\": \"choose one from the list\",\n\"evidence\": \"one sentence of acoustic evidence\",\n\"confidence\": 0.0~1.0\n}",
+  "num_samples": 120,
+  "accuracy": 0.3083,
+  "valid_json_count": 114,
+  "valid_json_rate": 0.95,
+  "strict_no_fence_json_count": 120,
+  "strict_no_fence_json_rate": 1.0,
+  "latency_mean_ms": 1255.39,
+  "latency_p50_ms": 1268.53,
+  "latency_p95_ms": 1346.91,
+  "model_load_seconds": 8.7
+}

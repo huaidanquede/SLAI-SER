@@ -1,0 +1,5 @@
+model,sex,num_samples,accuracy,macro_f1
+Qwen2.5-Omni-7B,Male,60,0.3167,0.2785
+Qwen2.5-Omni-7B,Female,60,0.3,0.245
+MiniCPM-o 2.6,Male,60,0.2167,0.143
+MiniCPM-o 2.6,Female,60,0.1833,0.0808

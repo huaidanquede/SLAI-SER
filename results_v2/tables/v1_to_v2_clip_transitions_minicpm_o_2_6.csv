@@ -1,0 +1,121 @@
+sample_id,true_emotion,intensity,v1_pred,v2_pred,v1_conf,v2_conf,v1_evidence,v2_evidence
+s001,sad,Medium,neutral,neutral,0.8,0.8,The speaker has a calm and steady pitch with a moderate speech rate.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s002,anger,High,INVALID,INVALID,0.9,0.9,Loud and forceful speech with a raised pitch.,Loud and forceful speech with a raised pitch
+s003,fear,High,neutral,neutral,0.8,0.8,The speaker's voice has a neutral pitch and moderate loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s004,neutral,Unspecified,neutral,neutral,0.8,0.8,The speaker has a calm and steady pitch with a moderate speech rate.,Monotone speech with no significant changes in pitch or loudness.
+s005,disgust,Medium,neutral,neutral,0.9,0.8,"The speaker's voice is calm and steady, with no significant changes in pitch or loudness.",The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s006,anger,Unspecified,neutral,neutral,0.8,0.8,"The pitch and loudness are normal, and the speech rate is moderate.",The speaker's tone is neutral and the pitch is steady.
+s007,disgust,Medium,neutral,neutral,0.8,0.8,The speaker's tone is neutral with a steady pitch and moderate loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s008,fear,Medium,INVALID,INVALID,0.9,0.8,The speaker's voice is raised and has a forceful tone.,Rising pitch and forceful speech rate
+s009,fear,Medium,neutral,neutral,0.9,0.8,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s010,happy,Medium,neutral,neutral,0.8,0.8,The speaker's tone is neutral with a steady pitch and moderate loudness.,Monotone speech with no significant changes in pitch or loudness.
+s011,happy,Unspecified,neutral,neutral,0.8,0.8,The pitch is neutral and the speech rate is steady.,The tone is neutral and the pitch is steady.
+s012,sad,High,neutral,neutral,0.8,0.8,The speaker has a calm and steady pitch with a moderate speech rate.,Monotone speech with no significant changes in pitch or loudness.
+s013,disgust,Low,neutral,neutral,0.8,0.8,The speaker's voice is steady and there are no significant changes in pitch or loudness.,The speaker's tone is neutral and the pitch is steady.
+s014,anger,High,INVALID,INVALID,0.9,0.8,Loud and forceful speech with a raised pitch.,Rising pitch and forceful speech rate indicate anger.
+s015,disgust,Low,neutral,neutral,0.8,0.8,"The speaker's voice has a neutral pitch and moderate loudness, with a steady speech rate.",The speaker's tone is neutral and there are no significant changes in pitch or loudness.
+s016,sad,Unspecified,neutral,neutral,0.9,0.8,"The speaker's voice is calm and steady, with no significant changes in pitch or loudness.",The speaker has a calm and steady pitch with a moderate speech rate.
+s017,fear,High,neutral,neutral,0.8,0.8,"The pitch and loudness of the speaker's voice are normal, with a moderate speech rate.",Speech with a neutral pitch and moderate loudness.
+s018,disgust,High,neutral,neutral,0.9,0.8,Monotone speech with no significant changes in pitch or loudness.,"The pitch and loudness of the voice are neutral, with a steady speech rate."
+s019,disgust,Medium,neutral,neutral,0.8,0.8,Monotone speech with a steady pitch and moderate loudness.,Monotone speech with no significant changes in pitch or loudness.
+s020,sad,Unspecified,neutral,neutral,0.8,0.8,"The pitch is steady, and the speech rate is moderate.",Monotone speech with no significant changes in pitch or loudness.
+s021,fear,High,INVALID,INVALID,0.8,0.8,The pitch is high and the speech rate is fast.,Rising pitch and forceful speech rate
+s022,happy,Unspecified,neutral,neutral,0.8,0.8,The speaker's tone is neutral with a steady pitch and moderate loudness.,The speaker's tone is neutral with a steady pitch and moderate loudness.
+s023,anger,High,neutral,happy,0.8,0.8,"The pitch and loudness of the voice are normal, and the speech rate is steady.",Upbeat and excited speech with a rising pitch at the end of the sentence.
+s024,sad,High,neutral,neutral,0.9,0.8,"The speaker's voice is calm and steady, with no significant changes in pitch or volume.",The speaker has a calm and steady pitch with a moderate speech rate.
+s025,happy,Medium,happy,happy,0.9,0.8,Excited and cheerful speech with a rising pitch at the end of the sentence.,Slight increase in pitch and a cheerful tone of voice.
+s026,sad,Unspecified,sad,neutral,0.8,0.8,"The speaker's voice has a low pitch and slow speech rate, indicating a somber mood.","The speaker's voice is calm and steady, with no significant changes in pitch or loudness."
+s027,disgust,High,neutral,neutral,0.8,0.8,Monotone speech with a steady pitch and moderate loudness.,Monotone speech with no significant changes in pitch or loudness.
+s028,fear,High,INVALID,INVALID,0.9,0.8,"The voice has a raised pitch and a forceful tone, indicating anger.","Squeaky, high-pitched voice with abrupt, forceful speech rate."
+s029,sad,Unspecified,neutral,neutral,0.8,0.8,The speaker's tone is neutral with a steady pitch and moderate loudness.,The pitch is steady and the speech rate is moderate.
+s030,sad,Medium,neutral,neutral,0.8,0.8,"The pitch and loudness are normal, and the speech rate is steady.",The speaker's voice is steady and there are no significant changes in pitch or loudness.
+s031,disgust,Unspecified,neutral,neutral,0.8,0.8,The speaker has a calm and steady pitch with a moderate speech rate.,"The speaker's tone is neutral and steady, with no significant changes in pitch or loudness."
+s032,sad,Low,neutral,neutral,0.9,0.8,Monotone speech with no significant changes in pitch or loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s033,fear,Low,neutral,neutral,0.9,0.8,"The speaker's voice is calm and steady, with no significant changes in pitch or loudness.",The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s034,happy,Medium,neutral,neutral,0.8,0.8,"The speaker's voice is neutral and steady, with no significant changes in pitch or loudness.",Monotone speech with no significant changes in pitch or loudness.
+s035,anger,Low,neutral,neutral,0.8,0.8,"The pitch and loudness of the speaker's voice are normal, and the speech rate is steady.",The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s036,fear,Low,neutral,neutral,0.8,0.8,Monotone speech with a steady pitch and moderate loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s037,fear,High,neutral,neutral,0.8,0.8,The speaker's voice has a neutral tone with a steady pitch and moderate loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s038,anger,High,INVALID,INVALID,0.9,0.8,Loud and forceful speech with a rising pitch at the end of the sentence.,Raised pitch and forceful loudness
+s039,neutral,Unspecified,neutral,neutral,0.9,0.8,Monotone speech with no significant changes in pitch or loudness.,Monotone speech with no significant changes in pitch or volume.
+s040,neutral,Unspecified,neutral,neutral,0.8,0.8,"The pitch is steady, and the speech rate is moderate.","The speaker's tone is neutral and steady, with no significant changes in pitch or loudness."
+s041,disgust,High,neutral,neutral,0.8,0.8,Monotone speech with a steady pitch and moderate loudness.,Monotone speech with no significant changes in pitch or loudness.
+s042,happy,Unspecified,neutral,neutral,0.8,0.8,"The pitch is steady, and the speech rate is moderate with no significant changes in loudness or rhythm.",The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s043,happy,Low,neutral,neutral,0.9,0.8,The speaker's voice is neutral and there is no significant variation in pitch or loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s044,anger,Medium,neutral,neutral,0.9,0.8,The speaker's voice is steady and there is no significant variation in pitch or loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s045,sad,Medium,neutral,neutral,0.9,0.8,"The speaker's voice is calm and steady, with no significant changes in pitch or loudness.",The voice is calm and steady with a neutral pitch and pace.
+s046,anger,Low,neutral,neutral,0.8,0.8,"The pitch and loudness of the voice are normal, and the speech rate is steady.",The speaker's tone is neutral and the pitch is steady.
+s047,disgust,Unspecified,neutral,neutral,0.8,0.8,The speaker's voice is steady with a neutral pitch and moderate loudness.,The speaker's tone is neutral with a steady pitch and moderate loudness.
+s048,disgust,Unspecified,neutral,neutral,0.8,0.8,The speaker's tone is neutral with a steady pitch and moderate loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s049,anger,Unspecified,neutral,neutral,0.8,0.8,"The pitch and loudness are steady, with a moderate speech rate and consistent rhythm.","Speech is clear and at a normal rate, with no significant changes in pitch or volume."
+s050,fear,Unspecified,neutral,neutral,0.8,0.8,"The pitch and loudness of the voice are normal, and the speech rate is moderate.","The pitch and loudness of the voice are normal, and the speech rate is steady."
+s051,happy,High,INVALID,INVALID,0.9,0.8,The voice is raised and has a forceful tone.,Rising pitch and forceful loudness
+s052,sad,Medium,neutral,neutral,0.8,0.8,The speaker has a calm and steady pitch with a moderate speech rate.,Monotone speech with no significant changes in pitch or loudness.
+s053,neutral,Unspecified,neutral,neutral,0.8,0.8,The speech has a neutral tone with a steady pitch and moderate loudness.,Monotone speech with no significant changes in pitch or loudness.
+s054,anger,Low,neutral,neutral,0.8,0.8,The speaker's voice is steady with a neutral pitch and moderate loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s055,anger,Unspecified,neutral,neutral,0.8,0.8,"The pitch is steady, and the speech rate is moderate.",Monotone speech with no significant changes in pitch or loudness.
+s056,fear,Medium,neutral,neutral,0.9,0.8,Monotone speech with no significant changes in pitch or loudness.,Monotone speech with no significant changes in pitch or loudness.
+s057,sad,Low,neutral,neutral,0.8,0.8,The speaker has a calm and steady pitch with a moderate speech rate.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s058,fear,Unspecified,neutral,neutral,0.8,0.8,"The pitch is steady, and the speech rate is moderate.",Monotone speech with no significant changes in pitch or loudness.
+s059,neutral,Unspecified,neutral,neutral,0.8,0.8,The speaker's tone is neutral with a steady pitch and moderate loudness.,Monotone speech with no significant changes in pitch or loudness.
+s060,fear,Medium,neutral,neutral,0.8,0.8,"The pitch and loudness are normal, and the speech rate is steady.",Monotone speech with no significant changes in pitch or loudness.
+s061,disgust,Low,neutral,neutral,0.8,0.8,The speaker's voice is steady and there are no significant changes in pitch or loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s062,neutral,Unspecified,neutral,neutral,0.8,0.8,"The pitch and loudness are normal, and the speech rate is steady.",Monotone speech with no significant changes in pitch or loudness.
+s063,anger,Medium,neutral,neutral,0.8,0.8,"The pitch and loudness are normal, and the speech rate is steady.","The pitch and loudness of the speaker's voice are steady and consistent, indicating a neutral emotional state."
+s064,sad,Low,neutral,neutral,0.8,0.8,The speaker has a calm and steady pitch with a moderate speech rate.,The speaker has a calm and steady pitch with a moderate speech rate.
+s065,neutral,Unspecified,neutral,neutral,0.8,0.8,Monotone speech with a steady pitch and moderate loudness.,Monotone speech with no significant changes in pitch or loudness.
+s066,anger,Low,neutral,neutral,0.8,0.8,The speech has a neutral tone with a steady pitch and moderate loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s067,neutral,Unspecified,neutral,neutral,0.8,0.8,The speaker's voice is steady with a neutral pitch and moderate loudness.,Monotone speech with no significant changes in pitch or loudness.
+s068,happy,Medium,neutral,neutral,0.8,0.8,The pitch is steady and the speech rate is moderate.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s069,anger,High,anger,anger,0.9,0.9,"The voice is raised, with a fast speech rate and a forceful tone.","The voice is raised and has a forceful tone, indicating strong emotion."
+s070,disgust,High,neutral,neutral,0.8,0.8,The speaker's voice has a neutral pitch and moderate loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s071,sad,Medium,neutral,neutral,0.8,0.8,The speaker's tone is neutral with a steady pitch and moderate loudness.,The speaker's tone is neutral and there are no significant changes in pitch or volume.
+s072,neutral,Unspecified,neutral,neutral,0.8,0.8,"The pitch is steady, and the speech rate is moderate.","The pitch is steady, and the speech rate is moderate."
+s073,fear,Low,neutral,neutral,0.8,0.8,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s074,happy,Unspecified,neutral,neutral,0.9,0.8,"The speaker's tone is neutral and steady, with no significant changes in pitch or loudness.",Monotone speech with no significant changes in pitch or loudness.
+s075,happy,High,neutral,neutral,0.8,0.8,"The pitch and loudness of the voice are normal, and the speech rate is steady.","The pitch and loudness of the speaker's voice are normal, with a steady speech rate."
+s076,anger,Low,neutral,neutral,0.8,0.8,The speaker's voice has a neutral pitch and moderate loudness.,Monotone speech with no significant changes in pitch or loudness.
+s077,sad,High,neutral,neutral,0.9,0.8,"The speaker's voice is calm and steady, with no significant changes in pitch or loudness.",The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s078,anger,Unspecified,neutral,neutral,0.8,0.8,"The speaker's voice is steady and has a moderate pitch, indicating a neutral emotional state.",The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s079,anger,Medium,neutral,neutral,0.9,0.8,"The speaker's tone is neutral and steady, with no significant changes in pitch or volume.",Monotone speech with no significant changes in pitch or loudness.
+s080,disgust,Low,neutral,neutral,0.8,0.8,The speaker's tone is neutral with a steady pitch and moderate loudness.,Monotone speech with no significant changes in pitch or volume.
+s081,fear,Low,neutral,neutral,0.9,0.8,Monotone speech with no significant changes in pitch or loudness.,Monotone speech with a steady pitch and moderate loudness.
+s082,happy,Low,neutral,neutral,0.8,0.8,The speaker's tone is neutral and the pitch is steady.,The speaker's tone is neutral and the pitch is steady.
+s083,disgust,Unspecified,neutral,neutral,0.9,0.8,Monotone speech with no significant changes in pitch or loudness.,Monotone speech with no significant changes in pitch or loudness.
+s084,happy,Unspecified,neutral,neutral,0.8,0.8,The pitch is neutral and the speech rate is moderate.,The pitch is normal and the speech rate is moderate.
+s085,neutral,Unspecified,neutral,neutral,0.8,0.8,"The pitch and loudness are neutral, with a steady speech rate and no significant pauses or rhythm changes.",Monotone speech with no significant changes in pitch or loudness.
+s086,neutral,Unspecified,neutral,neutral,0.8,0.8,The speaker's voice is neutral with a steady pitch and moderate loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s087,fear,Low,neutral,neutral,0.9,0.8,"The speaker's voice is calm and steady, with no significant changes in pitch or loudness.",The speaker's tone is neutral and there are no significant changes in pitch or loudness.
+s088,fear,Unspecified,fear,fear,0.8,0.8,Rising pitch and urgency in speech,Rising pitch and urgency in speech
+s089,anger,Medium,neutral,neutral,0.8,0.8,"The speaker's voice is steady and has a neutral tone, with no significant changes in pitch or loudness.",The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s090,neutral,Unspecified,neutral,neutral,0.8,0.8,"The pitch and loudness are steady, with a moderate speech rate and consistent rhythm, indicating a neutral emotional state.",Monotone speech with no significant changes in pitch or loudness.
+s091,happy,Low,neutral,neutral,0.8,0.8,The speaker's voice is steady with a neutral pitch and moderate loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s092,happy,Low,neutral,neutral,0.8,0.8,"The pitch and loudness are normal, and the speech rate is steady.",The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s093,disgust,Medium,neutral,neutral,0.8,0.8,Monotone speech with a steady pitch and moderate loudness.,Monotone speech with no significant changes in pitch or loudness.
+s094,neutral,Unspecified,neutral,neutral,0.8,0.8,"The pitch and loudness are steady, with a moderate speech rate and clear enunciation.","The pitch and loudness of the speaker's voice are neutral, with a steady speech rate."
+s095,anger,Medium,neutral,neutral,0.8,0.8,Monotone speech with a steady pitch and moderate loudness.,Monotone speech with no significant changes in pitch or loudness.
+s096,happy,High,neutral,neutral,0.8,0.8,The speaker's voice has a neutral pitch and moderate loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s097,neutral,Unspecified,neutral,neutral,0.8,0.8,The speaker has a neutral pitch and moderate loudness with a steady rhythm.,The speaker's tone is neutral and there are no significant changes in pitch or loudness.
+s098,happy,High,neutral,neutral,0.8,0.8,Clear and steady speech with a neutral pitch and moderate loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s099,disgust,Unspecified,neutral,neutral,0.8,0.8,The speaker has a calm and steady pitch with a moderate speech rate.,The speaker has a calm and steady pitch with a moderate speech rate.
+s100,neutral,Unspecified,neutral,neutral,0.8,0.8,The pitch is steady and the speech rate is moderate.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s101,fear,Medium,neutral,neutral,0.8,0.8,The speaker's voice is steady with a neutral pitch and moderate loudness.,Monotone speech with a steady pitch and moderate loudness.
+s102,neutral,Unspecified,neutral,neutral,0.8,0.8,"The pitch and rhythm are neutral, with a steady speech rate.",Monotone speech with no significant changes in pitch or loudness.
+s103,disgust,Medium,INVALID,INVALID,0.8,0.8,"The pitch is high and the speech rate is fast, indicating frustration or anger.",Raised pitch and elongated syllables
+s104,neutral,Unspecified,neutral,neutral,0.8,0.8,"The pitch and loudness are neutral, and the speech rate is steady without any noticeable acceleration or deceleration.",Monotone speech with no significant changes in pitch or loudness.
+s105,happy,Low,neutral,neutral,0.8,0.8,The speaker's tone is neutral with a steady pitch and moderate loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s106,fear,Unspecified,neutral,neutral,0.8,0.8,"The pitch and loudness of the speaker's voice are normal, and the speech rate is steady.",Speech with a neutral pitch and steady rhythm.
+s107,sad,High,neutral,neutral,0.8,0.8,"The speaker's voice is calm and steady, with no significant changes in pitch or loudness.",The speaker has a calm and steady pitch with a moderate speech rate.
+s108,happy,High,neutral,neutral,0.8,0.8,The speaker's voice has a neutral pitch and moderate loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s109,sad,High,neutral,neutral,0.8,0.8,"The pitch and loudness are normal, and the speech rate is steady.",The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s110,disgust,High,neutral,neutral,0.8,0.8,"The pitch and loudness of the speaker's voice are normal, and the speech rate is steady.","The pitch and loudness of the speaker's voice are normal, with a steady speech rate."
+s111,disgust,Low,neutral,neutral,0.8,0.8,"The pitch and loudness of the voice are normal, and the speech rate is steady.",The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s112,sad,Unspecified,neutral,neutral,0.8,0.8,The pitch is neutral and the speech rate is moderate.,Monotone speech with no significant changes in pitch or loudness.
+s113,fear,Unspecified,neutral,sad,0.8,0.8,"The pitch is steady, and the speech rate is moderate.",Monotone speech with a slight rise in pitch at the end of the sentence.
+s114,neutral,Unspecified,neutral,neutral,0.8,0.8,"The pitch is steady, and the speech rate is moderate.",The pitch is steady and the speech rate is moderate.
+s115,happy,Medium,neutral,neutral,0.9,0.8,The speaker's voice is steady and there is no significant variation in pitch or loudness.,The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s116,neutral,Unspecified,neutral,neutral,0.8,0.8,"The speaker's voice has a neutral pitch, moderate loudness, and a steady rhythm.",Monotone speech with no significant changes in pitch or loudness.
+s117,sad,Low,neutral,neutral,0.8,0.8,"The pitch and loudness are normal, and the speech rate is steady.",The speaker's tone is neutral and there is no significant variation in pitch or loudness.
+s118,anger,Unspecified,fear,fear,0.8,0.8,The voice has a high pitch and a sense of urgency in the speech rate.,Rising pitch and urgency in speech
+s119,neutral,Unspecified,neutral,neutral,0.8,0.8,The speaker's tone is neutral with a steady pitch and moderate loudness.,Monotone speech with no significant changes in pitch or loudness.
+s120,sad,Low,neutral,neutral,0.8,0.8,The speaker has a calm and steady pitch with a moderate speech rate.,The speaker's tone is neutral and there are no significant changes in pitch or loudness.

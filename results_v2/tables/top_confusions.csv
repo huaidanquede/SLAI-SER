@@ -1,0 +1,17 @@
+model,rank,true_emotion,pred_emotion,count,rate_within_true_class
+Qwen2.5-Omni-7B,1,disgust,neutral,16,0.8
+Qwen2.5-Omni-7B,2,sad,neutral,14,0.7
+Qwen2.5-Omni-7B,3,happy,neutral,14,0.7
+Qwen2.5-Omni-7B,4,anger,neutral,13,0.65
+Qwen2.5-Omni-7B,5,fear,neutral,9,0.45
+Qwen2.5-Omni-7B,6,fear,sad,5,0.25
+Qwen2.5-Omni-7B,7,anger,INVALID,4,0.2
+Qwen2.5-Omni-7B,8,disgust,sad,3,0.15
+MiniCPM-o 2.6,1,sad,neutral,20,1.0
+MiniCPM-o 2.6,2,disgust,neutral,19,0.95
+MiniCPM-o 2.6,3,happy,neutral,18,0.9
+MiniCPM-o 2.6,4,fear,neutral,15,0.75
+MiniCPM-o 2.6,5,anger,neutral,14,0.7
+MiniCPM-o 2.6,6,fear,INVALID,3,0.15
+MiniCPM-o 2.6,7,anger,INVALID,3,0.15
+MiniCPM-o 2.6,8,happy,INVALID,1,0.05

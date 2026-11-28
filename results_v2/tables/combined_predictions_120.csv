@@ -1,0 +1,601 @@
+sample_id,audio_path,original_filename,emotion,intensity,sex,actor_id,sentence_id,sentence_text,duration_seconds,group_id,f0_mean_hz,f0_mean_hz_sex_z,f0_range_semitones,f0_slope_hz,f0_jitter_pct,rms_mean_db,rms_mean_db_sex_z,dyn_range_db,syllable_rate_hz,syllable_rate_hz_sex_z,pause_count,pause_total_s,spec_centroid_hz,qwen2.5_omni_7b_pred,qwen2.5_omni_7b_correct,qwen2.5_omni_7b_conf,qwen2.5_omni_7b_valid,qwen2.5_omni_7b_latency_ms,qwen2.5_omni_7b_evidence,qwen2.5_omni_7b_raw_output,minicpm_o_2.6_pred,minicpm_o_2.6_correct,minicpm_o_2.6_conf,minicpm_o_2.6_valid,minicpm_o_2.6_latency_ms,minicpm_o_2.6_evidence,minicpm_o_2.6_raw_output
+s001,audio/s001.wav,1065_IEO_SAD_MD.wav,sad,Medium,Male,1065,IEO,It's eleven o'clock.,2.202187,,0.0,-1.57,0.0,0.0,0.0,-39.01,-0.99,9.14,2.0,-0.83,3,1.17,1072.7,neutral,False,0.8,True,1343.27,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1371.05,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s002,audio/s002.wav,1027_IEO_ANG_HI.wav,anger,High,Male,1027,IEO,It's eleven o'clock.,2.93625,,339.3,2.17,4.55,10.6,0.93,-12.8,2.14,19.43,4.24,1.28,0,0.0,2241.6,INVALID,False,0.8,False,1270.86,"The speaker's voice has a high pitch and is quite loud, indicating anger.","{""emotion"": ""angry"", ""evidence"": ""The speaker's voice has a high pitch and is quite loud, indicating anger."", ""confidence"": 0.8}",INVALID,False,0.9,False,1439.84,Loud and forceful speech with a raised pitch,"{
+""emotion"": ""angry"",
+""evidence"": ""Loud and forceful speech with a raised pitch"",
+""confidence"": 0.9
+}"
+s003,audio/s003.wav,1001_IEO_FEA_HI.wav,fear,High,Male,1001,IEO,It's eleven o'clock.,1.56825,,199.7,0.63,6.93,71.8,1.85,-22.31,1.01,22.3,2.67,-0.2,0,0.0,1913.8,INVALID,False,0.8,False,1212.27,"The speaker's voice has a high pitch and is quite loud, indicating anger.","{""emotion"": ""angry"", ""evidence"": ""The speaker's voice has a high pitch and is quite loud, indicating anger."", ""confidence"": 0.8}",neutral,False,0.8,True,1298.97,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s004,audio/s004.wav,1007_ITH_NEU_XX.wav,neutral,Unspecified,Female,1007,ITH,I think I have a doctor's appointment.,4.771438,,175.7,-0.57,11.1,-78.7,2.1,-36.76,-0.61,10.94,2.42,-0.5,5,1.4,1113.4,neutral,True,0.8,True,1161.0,The speaker's voice is steady with no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady with no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",neutral,True,0.8,True,1234.74,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s005,audio/s005.wav,1004_IEO_DIS_MD.wav,disgust,Medium,Female,1004,IEO,It's eleven o'clock.,3.636938,,191.3,-0.41,8.54,-103.1,0.81,-35.59,-0.44,18.03,1.76,-1.19,6,1.13,1739.8,neutral,False,0.8,True,1322.03,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1337.47,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s006,audio/s006.wav,1079_DFA_ANG_XX.wav,anger,Unspecified,Female,1079,DFA,Don't forget a jacket.,2.202187,group_02,264.8,0.35,4.73,-61.5,1.05,-23.06,1.41,20.88,3.64,0.77,0,0.0,1712.9,neutral,False,0.8,True,1133.37,The speaker's voice is steady with no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady with no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",neutral,False,0.8,True,1134.89,The speaker's tone is neutral and the pitch is steady.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and the pitch is steady."",
+""confidence"": 0.8
+}"
+s007,audio/s007.wav,1022_IEO_DIS_MD.wav,disgust,Medium,Male,1022,IEO,It's eleven o'clock.,2.335688,,130.4,-0.13,6.7,-67.6,0.82,-29.59,0.14,22.2,2.4,-0.46,2,0.55,1586.4,neutral,False,0.8,True,1225.08,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1379.53,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s008,audio/s008.wav,1048_IEO_FEA_MD.wav,fear,Medium,Male,1048,IEO,It's eleven o'clock.,2.102125,,265.4,1.36,3.82,50.5,0.72,-19.79,1.31,22.52,3.57,0.65,0,0.0,1760.2,neutral,False,0.8,True,1306.7,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",INVALID,False,0.8,False,1186.91,Rising pitch and forceful speech rate,"{
+""emotion"": ""angry"",
+""evidence"": ""Rising pitch and forceful speech rate"",
+""confidence"": 0.8
+}"
+s009,audio/s009.wav,1046_IEO_FEA_MD.wav,fear,Medium,Female,1046,IEO,It's eleven o'clock.,1.768438,,203.5,-0.28,5.3,-69.0,0.88,-37.63,-0.74,16.43,1.28,-1.69,1,0.4,1262.0,neutral,False,0.8,True,1237.74,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1245.91,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s010,audio/s010.wav,1039_IEO_HAP_MD.wav,happy,Medium,Male,1039,IEO,It's eleven o'clock.,2.202187,,127.7,-0.16,18.6,17.8,2.84,-24.65,0.73,21.07,5.88,2.82,0,0.0,1351.5,neutral,False,0.8,True,1280.11,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1170.34,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s011,audio/s011.wav,1059_TSI_HAP_XX.wav,happy,Unspecified,Male,1059,TSI,The surface is slick.,2.06875,group_01,248.0,1.17,9.72,87.2,2.19,-20.69,1.2,21.99,3.91,0.97,0,0.0,2513.8,neutral,False,0.8,True,1232.59,"The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1146.61,The tone is neutral and the pitch is steady.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The tone is neutral and the pitch is steady."",
+""confidence"": 0.8
+}"
+s012,audio/s012.wav,1077_IEO_SAD_HI.wav,sad,High,Male,1077,IEO,It's eleven o'clock.,2.836187,,0.0,-1.57,0.0,0.0,0.0,-41.14,-1.24,9.5,2.03,-0.8,4,1.0,1219.0,sad,True,0.7,True,1205.66,"The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness.","{""emotion"": ""sad"", ""evidence"": ""The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness."", ""confidence"": 0.7}",neutral,False,0.8,True,1198.19,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s013,audio/s013.wav,1042_IEO_DIS_LO.wav,disgust,Low,Male,1042,IEO,It's eleven o'clock.,2.602625,,0.0,-1.57,0.0,0.0,0.0,-37.46,-0.8,11.74,0.9,-1.87,5,1.17,1262.5,neutral,False,0.8,True,1403.96,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1287.17,The speaker's tone is neutral and the pitch is steady.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and the pitch is steady."",
+""confidence"": 0.8
+}"
+s014,audio/s014.wav,1090_IEO_ANG_HI.wav,anger,High,Male,1090,IEO,It's eleven o'clock.,2.8695,,286.2,1.59,6.4,-1.6,1.08,-22.39,1.0,22.11,3.78,0.84,0,0.0,2512.1,INVALID,False,0.8,False,1220.75,"The speaker's voice has a high pitch and is quite loud, indicating anger.","{""emotion"": ""angry"", ""evidence"": ""The speaker's voice has a high pitch and is quite loud, indicating anger."", ""confidence"": 0.8}",INVALID,False,0.8,False,1173.31,Rising pitch and forceful speech rate indicate anger.,"{
+""emotion"": ""angry"",
+""evidence"": ""Rising pitch and forceful speech rate indicate anger."",
+""confidence"": 0.8
+}"
+s015,audio/s015.wav,1071_IEO_DIS_LO.wav,disgust,Low,Male,1071,IEO,It's eleven o'clock.,2.002,,0.0,-1.57,0.0,0.0,0.0,-38.8,-0.96,9.63,1.84,-0.98,3,0.84,1067.4,neutral,False,0.8,True,1308.98,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1292.31,The speaker's tone is neutral and there are no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there are no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s016,audio/s016.wav,1058_WSI_SAD_XX.wav,sad,Unspecified,Female,1058,WSI,We'll stop in a couple of minutes.,3.06975,,0.0,-2.39,0.0,0.0,0.0,-38.96,-0.94,15.18,1.91,-1.04,2,0.44,1498.8,sad,True,0.8,True,1122.19,"The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness.","{""emotion"": ""sad"", ""evidence"": ""The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness."", ""confidence"": 0.8}",neutral,False,0.8,True,1393.86,The speaker has a calm and steady pitch with a moderate speech rate.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker has a calm and steady pitch with a moderate speech rate."",
+""confidence"": 0.8
+}"
+s017,audio/s017.wav,1030_IEO_FEA_HI.wav,fear,High,Female,1030,IEO,It's eleven o'clock.,2.002,,305.1,0.77,2.69,-8.4,0.78,-30.57,0.3,22.09,3.47,0.59,1,0.32,1654.6,sad,False,0.8,True,1264.3,"The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness.","{""emotion"": ""sad"", ""evidence"": ""The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness."", ""confidence"": 0.8}",neutral,False,0.8,True,1326.31,Speech with a neutral pitch and moderate loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Speech with a neutral pitch and moderate loudness."",
+""confidence"": 0.8
+}"
+s018,audio/s018.wav,1019_IEO_DIS_HI.wav,disgust,High,Male,1019,IEO,It's eleven o'clock.,2.56925,,172.0,0.33,5.49,-52.4,0.95,-29.7,0.12,23.14,1.97,-0.86,4,0.97,1657.1,neutral,False,0.8,True,1263.46,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1197.65,"The pitch and loudness of the voice are neutral, with a steady speech rate.","{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch and loudness of the voice are neutral, with a steady speech rate."",
+""confidence"": 0.8
+}"
+s019,audio/s019.wav,1020_IEO_DIS_MD.wav,disgust,Medium,Female,1020,IEO,It's eleven o'clock.,3.269938,,212.3,-0.19,2.23,18.7,0.64,-38.08,-0.81,9.44,1.87,-1.08,5,0.89,1202.0,sad,False,0.8,True,1186.74,"The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness.","{""emotion"": ""sad"", ""evidence"": ""The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness."", ""confidence"": 0.8}",neutral,False,0.8,True,1125.67,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s020,audio/s020.wav,1061_MTI_SAD_XX.wav,sad,Unspecified,Female,1061,MTI,Maybe tomorrow it will be cold.,2.802812,group_03,168.1,-0.65,4.36,-28.1,0.95,-36.3,-0.55,11.28,2.61,-0.3,1,0.54,1161.9,neutral,False,0.8,True,1247.63,The speaker's voice is steady and there are no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady and there are no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",neutral,False,0.8,True,1213.76,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s021,audio/s021.wav,1012_IEO_FEA_HI.wav,fear,High,Female,1012,IEO,It's eleven o'clock.,2.769437,,323.3,0.96,4.77,36.6,1.16,-22.83,1.44,21.12,2.75,-0.16,0,0.0,1707.8,neutral,False,0.8,True,1079.72,The speaker's voice is steady with no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady with no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",INVALID,False,0.8,False,1128.29,Rising pitch and forceful speech rate,"{
+""emotion"": ""angry"",
+""evidence"": ""Rising pitch and forceful speech rate"",
+""confidence"": 0.8
+}"
+s022,audio/s022.wav,1036_IOM_HAP_XX.wav,happy,Unspecified,Male,1036,IOM,I'm on my way to the meeting.,2.602625,,150.7,0.09,8.83,59.7,2.02,-31.11,-0.04,12.71,3.33,0.42,0,0.0,1041.3,neutral,False,0.8,True,1148.99,The speaker's voice is steady with a moderate pitch and a normal speech rate.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady with a moderate pitch and a normal speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1235.47,The speaker's tone is neutral with a steady pitch and moderate loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral with a steady pitch and moderate loudness."",
+""confidence"": 0.8
+}"
+s023,audio/s023.wav,1053_IEO_ANG_HI.wav,anger,High,Female,1053,IEO,It's eleven o'clock.,2.669313,,369.5,1.44,7.69,143.5,1.04,-17.27,2.26,21.97,3.68,0.81,0,0.0,2077.9,neutral,False,0.8,True,1290.04,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",happy,False,0.8,True,1191.86,Upbeat and excited speech with a rising pitch at the end of the sentence.,"{
+""emotion"": ""happy"",
+""evidence"": ""Upbeat and excited speech with a rising pitch at the end of the sentence."",
+""confidence"": 0.8
+}"
+s024,audio/s024.wav,1083_IEO_SAD_HI.wav,sad,High,Male,1083,IEO,It's eleven o'clock.,3.269938,,64.6,-0.86,3.6,13.6,1.37,-45.63,-1.78,7.85,3.24,0.34,6,1.22,1478.9,sad,True,0.7,True,1159.56,"The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness.","{""emotion"": ""sad"", ""evidence"": ""The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness."", ""confidence"": 0.7}",neutral,False,0.8,True,1271.12,The speaker has a calm and steady pitch with a moderate speech rate.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker has a calm and steady pitch with a moderate speech rate."",
+""confidence"": 0.8
+}"
+s025,audio/s025.wav,1063_IEO_HAP_MD.wav,happy,Medium,Female,1063,IEO,It's eleven o'clock.,1.701688,,511.0,2.91,2.37,-12.3,1.95,-33.0,-0.06,18.98,4.04,1.19,0,0.0,1790.0,happy,True,0.8,True,1161.91,"The speaker's voice has a high pitch and a quick rhythm, indicating excitement.","{""emotion"": ""happy"", ""evidence"": ""The speaker's voice has a high pitch and a quick rhythm, indicating excitement."", ""confidence"": 0.8}",happy,True,0.8,True,1179.15,Slight increase in pitch and a cheerful tone of voice.,"{
+""emotion"": ""happy"",
+""evidence"": ""Slight increase in pitch and a cheerful tone of voice."",
+""confidence"": 0.8
+}"
+s026,audio/s026.wav,1040_ITH_SAD_X.wav,sad,Unspecified,Male,1040,ITH,I think I have a doctor's appointment.,2.736063,,0.0,-1.57,0.0,0.0,0.0,-40.05,-1.11,9.59,3.76,0.83,1,0.22,1201.5,fear,False,0.8,True,1179.25,"The speaker's voice has a high pitch and is quite shaky, indicating fear.","{""emotion"": ""fear"", ""evidence"": ""The speaker's voice has a high pitch and is quite shaky, indicating fear."", ""confidence"": 0.8}",neutral,False,0.8,True,1382.27,"The speaker's voice is calm and steady, with no significant changes in pitch or loudness.","{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's voice is calm and steady, with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s027,audio/s027.wav,1041_IEO_DIS_HI.wav,disgust,High,Male,1041,IEO,It's eleven o'clock.,2.869562,,124.6,-0.19,3.64,30.0,0.74,-36.94,-0.74,12.48,0.73,-2.03,3,1.18,1422.4,sad,False,0.7,True,1235.06,"The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness.","{""emotion"": ""sad"", ""evidence"": ""The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness."", ""confidence"": 0.7}",neutral,False,0.8,True,1235.38,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s028,audio/s028.wav,1080_IEO_FEA_HI.wav,fear,High,Male,1080,IEO,It's eleven o'clock.,2.168813,,328.6,2.06,6.8,-51.4,1.49,-16.77,1.67,21.67,2.68,-0.19,0,0.0,1939.0,happy,False,0.8,True,1126.28,"The speaker's voice has a high pitch and a fast rhythm, indicating excitement.","{""emotion"": ""happy"", ""evidence"": ""The speaker's voice has a high pitch and a fast rhythm, indicating excitement."", ""confidence"": 0.8}",INVALID,False,0.8,False,1324.41,"Squeaky, high-pitched voice with abrupt, forceful speech rate.","{
+""emotion"": ""angry"",
+""evidence"": ""Squeaky, high-pitched voice with abrupt, forceful speech rate."",
+""confidence"": 0.8
+}"
+s029,audio/s029.wav,1079_DFA_SAD_XX.wav,sad,Unspecified,Female,1079,DFA,Don't forget a jacket.,2.135438,group_02,235.9,0.05,4.59,-41.1,1.12,-36.42,-0.56,14.9,2.89,-0.01,2,0.62,1259.1,neutral,False,0.8,True,1179.17,The speaker's voice is steady with no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady with no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",neutral,False,0.8,True,1053.02,The pitch is steady and the speech rate is moderate.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch is steady and the speech rate is moderate."",
+""confidence"": 0.8
+}"
+s030,audio/s030.wav,1049_IEO_SAD_MD.wav,sad,Medium,Female,1049,IEO,It's eleven o'clock.,2.969625,,220.8,-0.1,1.7,4.5,0.68,-39.57,-1.03,9.87,2.08,-0.86,9,1.59,1080.5,neutral,False,0.8,True,1412.33,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1330.23,The speaker's voice is steady and there are no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's voice is steady and there are no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s031,audio/s031.wav,1081_WSI_DIS_XX.wav,disgust,Unspecified,Male,1081,WSI,We'll stop in a couple of minutes.,3.003,,98.4,-0.48,4.6,-26.8,0.87,-37.61,-0.82,10.32,3.95,1.0,3,0.85,1141.9,sad,False,0.8,True,1156.29,"The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness.","{""emotion"": ""sad"", ""evidence"": ""The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness."", ""confidence"": 0.8}",neutral,False,0.8,True,1460.97,"The speaker's tone is neutral and steady, with no significant changes in pitch or loudness.","{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and steady, with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s032,audio/s032.wav,1051_IEO_SAD_LO.wav,sad,Low,Male,1051,IEO,It's eleven o'clock.,2.168813,,105.6,-0.4,1.93,-9.8,0.84,-38.21,-0.89,10.09,2.27,-0.58,2,0.68,1165.4,neutral,False,0.8,True,1348.57,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1207.98,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s033,audio/s033.wav,1054_IEO_FEA_LO.wav,fear,Low,Female,1054,IEO,It's eleven o'clock.,2.535875,,219.1,-0.12,1.74,-16.0,0.88,-39.98,-1.09,8.39,2.48,-0.44,5,1.18,1096.3,neutral,False,0.8,True,1377.18,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1258.13,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s034,audio/s034.wav,1032_IEO_HAP_MD.wav,happy,Medium,Male,1032,IEO,It's eleven o'clock.,2.035375,,0.0,-1.57,0.0,0.0,0.0,-37.27,-0.78,15.91,2.78,-0.1,1,0.16,1281.7,neutral,False,0.8,True,1353.45,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1175.16,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s035,audio/s035.wav,1028_IEO_ANG_LO.wav,anger,Low,Female,1028,IEO,It's eleven o'clock.,1.93525,,377.1,1.52,7.26,14.5,2.05,-29.21,0.5,22.23,2.88,-0.02,2,0.33,1539.8,neutral,False,0.8,True,1286.91,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1219.9,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s036,audio/s036.wav,1009_IEO_FEA_LO.wav,fear,Low,Female,1009,IEO,It's eleven o'clock.,1.93525,,217.4,-0.14,1.7,-6.2,0.68,-35.69,-0.46,17.42,1.91,-1.04,2,0.37,1522.6,sad,False,0.7,True,1125.25,"The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness.","{""emotion"": ""sad"", ""evidence"": ""The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness."", ""confidence"": 0.7}",neutral,False,0.8,True,1192.37,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s037,audio/s037.wav,1017_IEO_FEA_HI.wav,fear,High,Male,1017,IEO,It's eleven o'clock.,2.302313,,211.4,0.76,5.14,57.3,1.84,-36.58,-0.7,13.5,1.89,-0.94,4,0.78,1628.3,fear,True,0.7,True,1057.33,The speaker's voice has a high pitch and is shaky.,"{""emotion"": ""fear"", ""evidence"": ""The speaker's voice has a high pitch and is shaky."", ""confidence"": 0.7}",neutral,False,0.8,True,1296.15,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s038,audio/s038.wav,1074_IEO_ANG_HI.wav,anger,High,Female,1074,IEO,It's eleven o'clock.,2.602625,,423.7,2.0,4.0,27.8,1.25,-15.34,2.54,20.94,4.26,1.42,0,0.0,2254.6,neutral,False,0.8,True,1139.85,The speaker's voice is steady with no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady with no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",INVALID,False,0.8,False,1161.12,Raised pitch and forceful loudness,"{
+""emotion"": ""angry"",
+""evidence"": ""Raised pitch and forceful loudness"",
+""confidence"": 0.8
+}"
+s039,audio/s039.wav,1086_TIE_NEU_XX.wav,neutral,Unspecified,Male,1086,TIE,That is exactly what happened.,2.202187,,101.1,-0.45,11.9,-57.7,1.29,-35.64,-0.59,12.34,3.75,0.82,1,0.22,1574.0,neutral,True,0.8,True,1201.34,"The speaker's voice was steady with no noticeable changes in pitch, loudness, or rhythm.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice was steady with no noticeable changes in pitch, loudness, or rhythm."", ""confidence"": 0.8}",neutral,True,0.8,True,1098.57,Monotone speech with no significant changes in pitch or volume.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or volume."",
+""confidence"": 0.8
+}"
+s040,audio/s040.wav,1038_WSI_NEU_XX.wav,neutral,Unspecified,Male,1038,WSI,We'll stop in a couple of minutes.,2.902875,,134.1,-0.09,8.96,-26.8,1.4,-32.97,-0.27,18.96,2.85,-0.03,2,0.74,1796.7,neutral,True,0.8,True,1274.96,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,True,0.8,True,1357.6,"The speaker's tone is neutral and steady, with no significant changes in pitch or loudness.","{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and steady, with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s041,audio/s041.wav,1010_IEO_DIS_HI.wav,disgust,High,Female,1010,IEO,It's eleven o'clock.,3.303313,,253.9,0.24,5.8,20.6,1.05,-30.54,0.3,21.83,2.25,-0.68,1,0.15,1659.0,neutral,False,0.8,True,1355.6,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1152.32,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s042,audio/s042.wav,1061_MTI_HAP_XX.wav,happy,Unspecified,Female,1061,MTI,Maybe tomorrow it will be cold.,2.369063,group_03,211.2,-0.2,8.25,-35.8,1.34,-30.03,0.38,10.74,3.31,0.43,0,0.0,1201.8,neutral,False,0.8,True,1204.15,The speaker's voice is steady and there are no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady and there are no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",neutral,False,0.8,True,1294.92,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s043,audio/s043.wav,1060_IEO_HAP_LO.wav,happy,Low,Female,1060,IEO,It's eleven o'clock.,1.8685,,340.7,1.14,3.35,-5.5,0.76,-31.99,0.09,17.11,2.44,-0.48,1,0.12,1329.5,happy,True,0.8,True,1165.73,"The speaker's voice has a high pitch and a quick rhythm, indicating excitement.","{""emotion"": ""happy"", ""evidence"": ""The speaker's voice has a high pitch and a quick rhythm, indicating excitement."", ""confidence"": 0.8}",neutral,False,0.8,True,1308.13,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s044,audio/s044.wav,1023_IEO_ANG_MD.wav,anger,Medium,Male,1023,IEO,It's eleven o'clock.,1.8685,,230.9,0.98,5.03,20.1,1.34,-16.28,1.72,19.81,3.37,0.46,0,0.0,1655.8,INVALID,False,0.8,False,1168.37,"The speaker's voice has a high pitch and is quite loud, indicating anger.","{""emotion"": ""angry"", ""evidence"": ""The speaker's voice has a high pitch and is quite loud, indicating anger."", ""confidence"": 0.8}",neutral,False,0.8,True,1216.46,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s045,audio/s045.wav,1089_IEO_SAD_MD.wav,sad,Medium,Female,1089,IEO,It's eleven o'clock.,2.802812,,60.1,-1.77,0.0,0.1,0.23,-43.71,-1.64,7.12,2.64,-0.27,7,1.44,1606.4,neutral,False,0.8,True,1243.69,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1253.53,The voice is calm and steady with a neutral pitch and pace.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The voice is calm and steady with a neutral pitch and pace."",
+""confidence"": 0.8
+}"
+s046,audio/s046.wav,1047_IEO_ANG_LO.wav,anger,Low,Female,1047,IEO,It's eleven o'clock.,2.002,,278.8,0.5,3.74,33.7,0.88,-27.66,0.73,15.88,4.24,1.4,0,0.0,1496.0,neutral,False,0.8,True,1282.29,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1167.14,The speaker's tone is neutral and the pitch is steady.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and the pitch is steady."",
+""confidence"": 0.8
+}"
+s047,audio/s047.wav,1033_IWW_DIS_XX.wav,disgust,Unspecified,Male,1033,IWW,I wonder what this is about.,2.268937,,0.0,-1.57,0.0,0.0,0.0,-35.75,-0.6,13.49,2.33,-0.52,2,0.64,1675.3,neutral,False,0.8,True,1210.11,"The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1229.36,The speaker's tone is neutral with a steady pitch and moderate loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral with a steady pitch and moderate loudness."",
+""confidence"": 0.8
+}"
+s048,audio/s048.wav,1079_DFA_DIS_XX.wav,disgust,Unspecified,Female,1079,DFA,Don't forget a jacket.,2.282688,group_02,268.1,0.39,2.75,4.4,1.07,-34.56,-0.29,22.01,2.69,-0.22,2,0.49,1643.0,neutral,False,0.8,True,1134.9,The speaker's voice is steady with no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady with no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",neutral,False,0.8,True,1280.52,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s049,audio/s049.wav,1038_IOM_ANG_XX.wav,anger,Unspecified,Male,1038,IOM,I'm on my way to the meeting.,2.769437,,191.4,0.54,6.02,40.7,1.22,-23.35,0.88,14.48,3.26,0.35,0,0.0,1721.9,happy,False,0.8,True,984.93,The speaker's voice has a bright and lively pitch.,"{""emotion"": ""happy"", ""evidence"": ""The speaker's voice has a bright and lively pitch."", ""confidence"": 0.8}",neutral,False,0.8,True,1275.5,"Speech is clear and at a normal rate, with no significant changes in pitch or volume.","{
+""emotion"": ""neutral"",
+""evidence"": ""Speech is clear and at a normal rate, with no significant changes in pitch or volume."",
+""confidence"": 0.8
+}"
+s050,audio/s050.wav,1079_DFA_FEA_XX.wav,fear,Unspecified,Female,1079,DFA,Don't forget a jacket.,1.93525,group_02,359.7,1.34,11.3,236.7,2.0,-16.14,2.43,20.85,6.36,3.61,0,0.0,1832.3,happy,False,0.8,True,1096.66,The speaker's voice has a high pitch and a quick rhythm.,"{""emotion"": ""happy"", ""evidence"": ""The speaker's voice has a high pitch and a quick rhythm."", ""confidence"": 0.8}",neutral,False,0.8,True,1337.9,"The pitch and loudness of the voice are normal, and the speech rate is steady.","{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch and loudness of the voice are normal, and the speech rate is steady."",
+""confidence"": 0.8
+}"
+s051,audio/s051.wav,1029_IEO_HAP_HI.wav,happy,High,Female,1029,IEO,It's eleven o'clock.,2.06875,,459.0,2.37,3.81,52.0,0.67,-16.16,2.42,18.71,3.6,0.73,0,0.0,2595.2,happy,True,0.8,True,1182.91,"The speaker's voice has a high pitch and a quick rhythm, indicating excitement.","{""emotion"": ""happy"", ""evidence"": ""The speaker's voice has a high pitch and a quick rhythm, indicating excitement."", ""confidence"": 0.8}",INVALID,False,0.8,False,1166.99,Rising pitch and forceful loudness,"{
+""emotion"": ""angry"",
+""evidence"": ""Rising pitch and forceful loudness"",
+""confidence"": 0.8
+}"
+s052,audio/s052.wav,1078_IEO_SAD_MD.wav,sad,Medium,Female,1078,IEO,It's eleven o'clock.,2.43575,,218.8,-0.12,5.3,-58.1,0.84,-36.36,-0.55,15.19,1.89,-1.06,3,0.63,1267.4,sad,True,0.7,True,1233.68,"The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness.","{""emotion"": ""sad"", ""evidence"": ""The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness."", ""confidence"": 0.7}",neutral,False,0.8,True,1181.03,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s053,audio/s053.wav,1061_MTI_NEU_XX.wav,neutral,Unspecified,Female,1061,MTI,Maybe tomorrow it will be cold.,2.736063,group_03,145.8,-0.88,6.99,27.0,1.27,-37.53,-0.73,10.4,4.35,1.51,0,0.0,1194.0,neutral,True,0.8,True,1175.64,The speaker's voice is steady with no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady with no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",neutral,True,0.8,True,1194.81,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s054,audio/s054.wav,1031_IEO_ANG_LO.wav,anger,Low,Male,1031,IEO,It's eleven o'clock.,1.901875,,0.0,-1.57,0.0,0.0,0.0,-30.75,-0.0,19.68,2.65,-0.22,1,0.15,1614.5,neutral,False,0.8,True,1337.88,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1332.92,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s055,audio/s055.wav,1076_ITS_ANG_XX.wav,anger,Unspecified,Female,1076,ITS,I think I've seen this before.,3.06975,,203.2,-0.29,6.56,-66.1,1.24,-33.27,-0.1,14.6,3.16,0.27,0,0.0,1954.4,neutral,False,0.8,True,1269.52,"The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1208.7,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s056,audio/s056.wav,1006_IEO_FEA_MD.wav,fear,Medium,Female,1006,IEO,It's eleven o'clock.,2.302313,,226.6,-0.04,6.0,-43.4,1.12,-39.05,-0.95,10.57,2.87,-0.03,3,0.64,1269.1,neutral,False,0.8,True,1306.21,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1127.85,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s057,audio/s057.wav,1003_IEO_SAD_LO.wav,sad,Low,Female,1003,IEO,It's eleven o'clock.,2.5025,,219.6,-0.12,2.73,-34.9,0.66,-41.09,-1.25,9.02,1.41,-1.56,4,1.31,1471.6,neutral,False,0.8,True,1322.76,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1276.81,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s058,audio/s058.wav,1061_MTI_FEA_XX.wav,fear,Unspecified,Female,1061,MTI,Maybe tomorrow it will be cold.,3.103125,group_03,217.9,-0.13,6.76,10.4,1.16,-32.23,0.05,15.42,1.92,-1.03,1,0.94,1241.0,sad,False,0.7,True,1250.46,"The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness.","{""emotion"": ""sad"", ""evidence"": ""The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness."", ""confidence"": 0.7}",neutral,False,0.8,True,1206.13,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s059,audio/s059.wav,1034_IWL_NEU_XX.wav,neutral,Unspecified,Male,1034,IWL,I would like a new alarm clock.,2.302313,,106.8,-0.39,2.98,-6.3,0.63,-32.39,-0.2,15.49,1.43,-1.37,1,0.72,1058.3,neutral,True,0.8,True,1168.54,The speaker's voice is steady and there are no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady and there are no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",neutral,True,0.8,True,1173.83,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s060,audio/s060.wav,1075_IEO_FEA_MD.wav,fear,Medium,Female,1075,IEO,It's eleven o'clock.,2.902875,,186.0,-0.46,4.26,-53.9,1.12,-37.98,-0.79,11.7,1.87,-1.08,4,1.46,1146.3,neutral,False,0.8,True,1314.21,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1255.71,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s061,audio/s061.wav,1073_IEO_DIS_LO.wav,disgust,Low,Female,1073,IEO,It's eleven o'clock.,1.901875,,223.1,-0.08,2.79,-2.0,1.49,-31.68,0.14,19.52,1.86,-1.09,3,0.71,1211.8,neutral,False,0.8,True,1323.23,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1300.78,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s062,audio/s062.wav,1025_IWL_NEU_XX.wav,neutral,Unspecified,Female,1025,IWL,I would like a new alarm clock.,2.702688,,193.0,-0.39,6.57,-56.1,1.0,-36.22,-0.53,11.15,2.25,-0.68,1,0.61,1061.2,neutral,True,0.8,True,1218.41,The speaker's voice is steady and there are no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady and there are no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",neutral,True,0.8,True,1201.16,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s063,audio/s063.wav,1013_IEO_ANG_MD.wav,anger,Medium,Female,1013,IEO,It's eleven o'clock.,1.835187,,347.4,1.21,6.6,-63.3,1.39,-23.97,1.27,23.32,3.55,0.68,1,0.13,1680.2,INVALID,False,0.8,False,1209.61,"The speaker's voice has a high pitch and is quite loud, indicating anger.","{""emotion"": ""angry"", ""evidence"": ""The speaker's voice has a high pitch and is quite loud, indicating anger."", ""confidence"": 0.8}",neutral,False,0.8,True,1453.43,"The pitch and loudness of the speaker's voice are steady and consistent, indicating a neutral emotional state.","{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch and loudness of the speaker's voice are steady and consistent, indicating a neutral emotional state."",
+""confidence"": 0.8
+}"
+s064,audio/s064.wav,1087_IEO_SAD_LO.wav,sad,Low,Male,1087,IEO,It's eleven o'clock.,2.469125,,101.5,-0.45,13.4,73.8,2.36,-41.19,-1.25,8.81,4.57,1.59,2,0.37,1057.2,neutral,False,0.8,True,1270.36,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1315.8,The speaker has a calm and steady pitch with a moderate speech rate.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker has a calm and steady pitch with a moderate speech rate."",
+""confidence"": 0.8
+}"
+s065,audio/s065.wav,1042_TAI_NEU_XX.wav,neutral,Unspecified,Male,1042,TAI,The airplane is almost full.,2.302313,,130.6,-0.13,6.4,-36.5,0.97,-33.29,-0.31,13.82,2.41,-0.45,1,0.18,1233.1,neutral,True,0.8,True,1268.2,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speed.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speed."", ""confidence"": 0.8}",neutral,True,0.8,True,1163.57,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s066,audio/s066.wav,1026_IEO_ANG_LO.wav,anger,Low,Male,1026,IEO,It's eleven o'clock.,1.968625,,130.0,-0.13,2.19,12.0,0.62,-29.55,0.14,23.67,3.09,0.19,1,0.19,1478.2,neutral,False,0.8,True,1318.04,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1306.44,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s067,audio/s067.wav,1090_ITS_NEU_XX.wav,neutral,Unspecified,Male,1090,ITS,I think I've seen this before.,2.535875,,103.5,-0.43,15.1,-53.5,2.07,-37.28,-0.78,16.37,3.51,0.59,1,0.19,1846.1,neutral,True,0.8,True,1360.94,"The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,True,0.8,True,1184.38,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s068,audio/s068.wav,1052_IEO_HAP_MD.wav,happy,Medium,Female,1052,IEO,It's eleven o'clock.,1.93525,,170.9,-0.62,11.76,69.7,1.72,-37.01,-0.65,13.52,3.68,0.81,1,0.35,1375.4,neutral,False,0.8,True,1284.71,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1286.66,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s069,audio/s069.wav,1050_IEO_ANG_HI.wav,anger,High,Male,1050,IEO,It's eleven o'clock.,2.369,,329.8,2.07,6.95,-11.0,1.29,-13.39,2.07,20.75,4.02,1.07,0,0.0,1753.2,anger,True,0.8,True,1186.22,"The speaker's voice has a high pitch and is quite loud, indicating strong emotion.","{""emotion"": ""anger"", ""evidence"": ""The speaker's voice has a high pitch and is quite loud, indicating strong emotion."", ""confidence"": 0.8}",anger,True,0.9,True,1181.73,"The voice is raised and has a forceful tone, indicating strong emotion.","{
+""emotion"": ""anger"",
+""evidence"": ""The voice is raised and has a forceful tone, indicating strong emotion."",
+""confidence"": 0.9
+}"
+s070,audio/s070.wav,1025_IEO_DIS_HI.wav,disgust,High,Female,1025,IEO,It's eleven o'clock.,3.37,,199.2,-0.33,8.9,-5.1,2.51,-37.58,-0.73,11.75,1.06,-1.92,4,0.86,1593.6,neutral,False,0.8,True,1320.13,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1274.92,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s071,audio/s071.wav,1085_IEO_SAD_MD.wav,sad,Medium,Male,1085,IEO,It's eleven o'clock.,2.268937,,94.8,-0.52,14.29,-28.3,2.87,-40.24,-1.13,14.77,1.52,-1.29,3,0.64,1448.1,neutral,False,0.8,True,1287.45,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1256.64,The speaker's tone is neutral and there are no significant changes in pitch or volume.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there are no significant changes in pitch or volume."",
+""confidence"": 0.8
+}"
+s072,audio/s072.wav,1030_ITS_NEU_XX.wav,neutral,Unspecified,Female,1030,ITS,I think I've seen this before.,2.335688,,141.7,-0.92,9.58,-69.4,1.28,-36.35,-0.55,13.91,3.65,0.78,1,0.32,1465.3,neutral,True,0.8,True,1374.98,"The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,True,0.8,True,1230.45,"The pitch is steady, and the speech rate is moderate.","{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch is steady, and the speech rate is moderate."",
+""confidence"": 0.8
+}"
+s073,audio/s073.wav,1015_IEO_FEA_LO.wav,fear,Low,Male,1015,IEO,It's eleven o'clock.,1.901875,,125.6,-0.18,2.64,21.4,0.87,-35.98,-0.63,14.32,1.23,-1.56,2,0.73,1248.0,neutral,False,0.8,True,1359.77,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1275.25,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s074,audio/s074.wav,1005_TAI_HAP_XX.wav,happy,Unspecified,Male,1005,TAI,The airplane is almost full.,2.836187,,148.4,0.07,12.74,130.8,1.64,-34.12,-0.4,12.46,3.16,0.26,0,0.0,1652.4,neutral,False,0.8,True,1249.58,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1186.48,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s075,audio/s075.wav,1064_IEO_HAP_HI.wav,happy,High,Male,1064,IEO,It's eleven o'clock.,3.103125,,163.1,0.23,21.52,145.3,1.7,-18.27,1.49,21.52,2.54,-0.32,0,0.0,1593.4,neutral,False,0.8,True,1324.9,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1325.37,"The pitch and loudness of the speaker's voice are normal, with a steady speech rate.","{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch and loudness of the speaker's voice are normal, with a steady speech rate."",
+""confidence"": 0.8
+}"
+s076,audio/s076.wav,1016_IEO_ANG_LO.wav,anger,Low,Male,1016,IEO,It's eleven o'clock.,2.302313,,145.7,0.04,5.61,16.1,1.17,-29.66,0.13,18.84,3.5,0.58,0,0.0,1159.4,neutral,False,0.8,True,1356.51,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1223.38,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s077,audio/s077.wav,1002_IEO_SAD_HI.wav,sad,High,Female,1002,IEO,It's eleven o'clock.,2.736063,,0.0,-2.39,0.0,0.0,0.0,-42.91,-1.52,5.84,3.94,1.09,7,1.24,1441.5,neutral,False,0.8,True,1385.6,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1289.3,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s078,audio/s078.wav,1061_MTI_ANG_XX.wav,anger,Unspecified,Female,1061,MTI,Maybe tomorrow it will be cold.,3.870563,group_03,265.8,0.36,22.99,151.1,1.93,-19.9,1.87,22.61,2.26,-0.67,1,0.12,1556.9,neutral,False,0.8,True,1364.07,The speaker's voice is steady and there are no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady and there are no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",neutral,False,0.8,True,1235.68,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s079,audio/s079.wav,1021_IEO_ANG_MD.wav,anger,Medium,Female,1021,IEO,It's eleven o'clock.,2.56925,,232.5,0.02,3.9,14.2,1.12,-32.48,0.02,20.68,3.09,0.2,2,0.39,1564.6,neutral,False,0.8,True,1317.61,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1192.06,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s080,audio/s080.wav,1008_IEO_DIS_LO.wav,disgust,Low,Female,1008,IEO,It's eleven o'clock.,2.635937,,221.9,-0.09,4.01,4.9,1.32,-34.32,-0.25,18.58,2.02,-0.92,4,0.9,1259.4,neutral,False,0.8,True,1349.8,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1140.22,Monotone speech with no significant changes in pitch or volume.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or volume."",
+""confidence"": 0.8
+}"
+s081,audio/s081.wav,1067_IEO_FEA_LO.wav,fear,Low,Male,1067,IEO,It's eleven o'clock.,2.836187,,160.5,0.2,6.0,-42.6,1.28,-34.61,-0.46,17.19,1.59,-1.22,1,0.8,1425.6,neutral,False,0.8,True,1338.46,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1173.45,Monotone speech with a steady pitch and moderate loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with a steady pitch and moderate loudness."",
+""confidence"": 0.8
+}"
+s082,audio/s082.wav,1035_IEO_HAP_LO.wav,happy,Low,Male,1035,IEO,It's eleven o'clock.,1.968625,,228.5,0.95,11.68,173.8,1.95,-20.48,1.22,23.44,2.47,-0.39,0,0.0,1527.4,happy,True,0.8,True,1192.62,"The speaker's voice has a high pitch and a fast speech rate, indicating excitement.","{""emotion"": ""happy"", ""evidence"": ""The speaker's voice has a high pitch and a fast speech rate, indicating excitement."", ""confidence"": 0.8}",neutral,False,0.8,True,1277.88,The speaker's tone is neutral and the pitch is steady.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and the pitch is steady."",
+""confidence"": 0.8
+}"
+s083,audio/s083.wav,1059_TSI_DIS_XX.wav,disgust,Unspecified,Male,1059,TSI,The surface is slick.,2.282688,group_01,0.0,-1.57,0.0,0.0,0.0,-30.95,-0.03,19.79,2.67,-0.2,0,0.0,3200.2,neutral,False,0.8,True,1320.21,"The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1196.82,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s084,audio/s084.wav,1079_DFA_HAP_XX.wav,happy,Unspecified,Female,1079,DFA,Don't forget a jacket.,2.035375,group_02,397.5,1.73,10.7,80.0,2.57,-27.75,0.71,21.26,4.03,1.18,0,0.0,1608.5,neutral,False,0.8,True,1149.99,The speaker's voice is steady with no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady with no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",neutral,False,0.8,True,1145.9,The pitch is normal and the speech rate is moderate.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch is normal and the speech rate is moderate."",
+""confidence"": 0.8
+}"
+s085,audio/s085.wav,1014_TAI_NEU_XX.wav,neutral,Unspecified,Male,1014,TAI,The airplane is almost full.,2.769437,,149.1,0.08,4.51,-24.3,0.8,-30.1,0.08,15.76,3.33,0.42,0,0.0,1773.9,neutral,True,0.8,True,1262.17,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,True,0.8,True,1150.04,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s086,audio/s086.wav,1017_ITH_NEU_XX.wav,neutral,Unspecified,Male,1017,ITH,I think I have a doctor's appointment.,2.202187,,114.4,-0.31,3.85,-20.4,0.85,-34.6,-0.46,14.26,3.26,0.35,1,0.4,1234.8,neutral,True,0.8,True,1105.35,The speaker's voice is steady with no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady with no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",neutral,True,0.8,True,1270.6,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s087,audio/s087.wav,1069_IEO_FEA_LO.wav,fear,Low,Male,1069,IEO,It's eleven o'clock.,1.93525,,110.9,-0.35,3.3,6.4,1.14,-35.52,-0.57,14.14,1.9,-0.93,2,0.58,1194.7,sad,False,0.8,True,1263.35,"The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness.","{""emotion"": ""sad"", ""evidence"": ""The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness."", ""confidence"": 0.8}",neutral,False,0.8,True,1394.63,The speaker's tone is neutral and there are no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there are no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s088,audio/s088.wav,1059_TSI_FEA_XX.wav,fear,Unspecified,Male,1059,TSI,The surface is slick.,1.801813,group_01,281.2,1.53,24.52,284.7,2.76,-17.77,1.55,18.56,4.46,1.48,0,0.0,2576.6,fear,True,0.8,True,1030.7,The speaker's voice has a high pitch and is shaky.,"{""emotion"": ""fear"", ""evidence"": ""The speaker's voice has a high pitch and is shaky."", ""confidence"": 0.8}",fear,True,0.8,True,1081.79,Rising pitch and urgency in speech,"{
+""emotion"": ""fear"",
+""evidence"": ""Rising pitch and urgency in speech"",
+""confidence"": 0.8
+}"
+s089,audio/s089.wav,1018_IEO_ANG_MD.wav,anger,Medium,Female,1018,IEO,It's eleven o'clock.,1.901875,,262.8,0.33,3.44,33.0,1.14,-28.31,0.63,18.96,2.84,-0.06,1,0.44,1517.1,happy,False,0.8,True,1154.21,"The speaker's voice has a high pitch and a quick rhythm, indicating excitement.","{""emotion"": ""happy"", ""evidence"": ""The speaker's voice has a high pitch and a quick rhythm, indicating excitement."", ""confidence"": 0.8}",neutral,False,0.8,True,1281.26,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s090,audio/s090.wav,1055_IOM_NEU_XX.wav,neutral,Unspecified,Female,1055,IOM,I'm on my way to the meeting.,2.168813,,174.3,-0.59,7.23,-43.5,0.84,-35.79,-0.47,11.13,3.09,0.2,1,0.31,1165.4,neutral,True,0.8,True,1367.35,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,True,0.8,True,1180.3,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s091,audio/s091.wav,1024_IEO_HAP_LO.wav,happy,Low,Female,1024,IEO,It's eleven o'clock.,1.901875,,197.2,-0.35,8.66,-57.0,1.98,-36.16,-0.52,12.57,3.01,0.11,2,0.31,1578.1,neutral,False,0.8,True,1241.47,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1343.06,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s092,audio/s092.wav,1045_IEO_HAP_LO.wav,happy,Low,Male,1045,IEO,It's eleven o'clock.,1.735062,,211.0,0.76,3.17,12.8,1.12,-34.19,-0.41,16.3,2.4,-0.46,1,0.18,1206.3,sad,False,0.8,True,1236.91,"The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness.","{""emotion"": ""sad"", ""evidence"": ""The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness."", ""confidence"": 0.8}",neutral,False,0.8,True,1335.32,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s093,audio/s093.wav,1011_IEO_DIS_MD.wav,disgust,Medium,Male,1011,IEO,It's eleven o'clock.,2.836187,,207.9,0.72,3.91,-19.9,1.18,-28.94,0.21,22.83,1.82,-1.0,2,0.51,1540.1,neutral,False,0.8,True,1251.1,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1121.78,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s094,audio/s094.wav,1079_DFA_NEU_XX.wav,neutral,Unspecified,Female,1079,DFA,Don't forget a jacket.,2.135438,group_02,236.0,0.05,4.1,-13.0,1.04,-35.7,-0.46,14.43,2.45,-0.47,2,0.53,1274.2,neutral,True,0.8,True,1208.01,The speaker's voice is steady with no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady with no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",neutral,True,0.8,True,1386.66,"The pitch and loudness of the speaker's voice are neutral, with a steady speech rate.","{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch and loudness of the speaker's voice are neutral, with a steady speech rate."",
+""confidence"": 0.8
+}"
+s095,audio/s095.wav,1070_IEO_ANG_MD.wav,anger,Medium,Male,1070,IEO,It's eleven o'clock.,2.282688,,186.3,0.49,5.07,38.3,1.17,-24.45,0.75,21.17,3.85,0.91,0,0.0,1692.2,neutral,False,0.8,True,1305.22,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1175.88,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s096,audio/s096.wav,1091_IEO_HAP_HI.wav,happy,High,Female,1091,IEO,It's eleven o'clock.,2.002,,217.8,-0.13,5.21,-68.7,0.75,-26.25,0.94,22.18,3.66,0.79,0,0.0,2225.7,neutral,False,0.8,True,1303.36,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1324.38,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s097,audio/s097.wav,1011_IOM_NEU_XX.wav,neutral,Unspecified,Male,1011,IOM,I'm on my way to the meeting.,2.135438,,102.4,-0.44,4.8,-29.4,1.0,-33.85,-0.37,13.32,2.94,0.05,1,0.35,1167.7,neutral,True,0.8,True,1306.21,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,True,0.8,True,1332.7,The speaker's tone is neutral and there are no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there are no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s098,audio/s098.wav,1043_IEO_HAP_HI.wav,happy,High,Female,1043,IEO,It's eleven o'clock.,1.93525,,270.4,0.41,6.11,79.8,1.2,-27.81,0.71,21.25,3.81,0.95,0,0.0,1516.4,neutral,False,0.8,True,1265.52,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1444.16,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s099,audio/s099.wav,1061_MTI_DIS_XX.wav,disgust,Unspecified,Female,1061,MTI,Maybe tomorrow it will be cold.,4.270937,group_03,154.1,-0.8,9.17,39.5,1.44,-34.96,-0.35,14.72,1.88,-1.07,3,1.36,1339.6,neutral,False,0.8,True,1171.83,The speaker's voice is steady and there are no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady and there are no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",neutral,False,0.8,True,1414.48,The speaker has a calm and steady pitch with a moderate speech rate.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker has a calm and steady pitch with a moderate speech rate."",
+""confidence"": 0.8
+}"
+s100,audio/s100.wav,1054_IWW_NEU_XX.wav,neutral,Unspecified,Female,1054,IWW,I wonder what this is about.,1.801813,,205.5,-0.26,3.6,-36.8,0.78,-38.17,-0.82,7.61,5.0,2.19,0,0.0,1191.4,neutral,True,0.8,True,1344.28,"The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,True,0.8,True,1295.77,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s101,audio/s101.wav,1086_IEO_FEA_MD.wav,fear,Medium,Male,1086,IEO,It's eleven o'clock.,1.968625,,127.7,-0.16,17.48,-105.2,1.7,-34.05,-0.4,18.97,1.6,-1.21,3,0.99,1672.1,fear,True,0.7,True,1024.86,The speaker's voice has a high pitch and is shaky.,"{""emotion"": ""fear"", ""evidence"": ""The speaker's voice has a high pitch and is shaky."", ""confidence"": 0.7}",neutral,False,0.8,True,1221.55,Monotone speech with a steady pitch and moderate loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with a steady pitch and moderate loudness."",
+""confidence"": 0.8
+}"
+s102,audio/s102.wav,1059_TSI_NEU_XX.wav,neutral,Unspecified,Male,1059,TSI,The surface is slick.,2.402375,group_01,165.8,0.26,3.38,35.4,0.98,-30.67,0.01,20.58,2.59,-0.28,2,0.53,2923.0,neutral,True,0.8,True,1324.42,"The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,True,0.8,True,1132.34,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s103,audio/s103.wav,1044_IEO_DIS_MD.wav,disgust,Medium,Male,1044,IEO,It's eleven o'clock.,2.702688,,202.3,0.66,6.75,1.2,1.28,-14.79,1.9,18.89,3.77,0.83,0,0.0,1591.3,INVALID,False,0.8,False,1234.04,"The speaker's voice has a high pitch and is quite loud, indicating anger.","{""emotion"": ""angry"", ""evidence"": ""The speaker's voice has a high pitch and is quite loud, indicating anger."", ""confidence"": 0.8}",INVALID,False,0.8,False,1065.46,Raised pitch and elongated syllables,"{
+""emotion"": ""angry"",
+""evidence"": ""Raised pitch and elongated syllables"",
+""confidence"": 0.8
+}"
+s104,audio/s104.wav,1009_TAI_NEU_XX.wav,neutral,Unspecified,Female,1009,TAI,The airplane is almost full.,2.836187,,203.1,-0.29,4.97,-54.5,0.7,-34.04,-0.21,16.26,2.86,-0.04,2,0.36,1417.3,neutral,True,0.8,True,1299.94,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,True,0.8,True,1188.81,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s105,audio/s105.wav,1084_IEO_HAP_LO.wav,happy,Low,Female,1084,IEO,It's eleven o'clock.,2.202187,,160.4,-0.73,20.05,19.0,2.27,-33.1,-0.07,22.28,2.25,-0.68,3,0.6,1695.4,neutral,False,0.8,True,1299.37,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1379.71,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s106,audio/s106.wav,1072_IWL_FEA_XX.wav,fear,Unspecified,Female,1072,IWL,I would like a new alarm clock.,3.06975,,302.3,0.74,2.9,14.1,0.73,-24.01,1.27,18.52,2.76,-0.15,1,0.7,1238.9,neutral,False,0.8,True,1191.84,The speaker's voice is steady and there are no noticeable changes in pitch or rhythm.,"{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice is steady and there are no noticeable changes in pitch or rhythm."", ""confidence"": 0.8}",neutral,False,0.8,True,1064.17,Speech with a neutral pitch and steady rhythm.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Speech with a neutral pitch and steady rhythm."",
+""confidence"": 0.8
+}"
+s107,audio/s107.wav,1068_IEO_SAD_HI.wav,sad,High,Male,1068,IEO,It's eleven o'clock.,4.07075,,0.0,-1.57,0.0,0.0,0.0,-41.3,-1.26,4.39,2.85,-0.03,7,2.05,1484.0,neutral,False,0.8,True,1313.33,"The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1266.39,The speaker has a calm and steady pitch with a moderate speech rate.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker has a calm and steady pitch with a moderate speech rate."",
+""confidence"": 0.8
+}"
+s108,audio/s108.wav,1057_IEO_HAP_HI.wav,happy,High,Male,1057,IEO,It's eleven o'clock.,1.8685,,219.4,0.85,3.86,-21.4,0.93,-17.55,1.57,16.52,5.41,2.38,0,0.0,1649.7,happy,True,0.8,True,1264.33,"The speaker's voice has a high pitch and a quick rhythm, indicating excitement.","{""emotion"": ""happy"", ""evidence"": ""The speaker's voice has a high pitch and a quick rhythm, indicating excitement."", ""confidence"": 0.8}",neutral,False,0.8,True,1324.28,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s109,audio/s109.wav,1037_IEO_SAD_HI.wav,sad,High,Female,1037,IEO,It's eleven o'clock.,2.035375,,0.0,-2.39,0.0,0.0,0.0,-40.74,-1.2,8.35,2.44,-0.48,3,0.59,1233.6,neutral,False,0.8,True,1340.38,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1255.34,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s110,audio/s110.wav,1055_IEO_DIS_HI.wav,disgust,High,Female,1055,IEO,It's eleven o'clock.,3.06975,,259.1,0.29,11.43,-19.4,1.31,-24.55,1.19,21.79,2.96,0.06,1,0.13,1793.7,neutral,False,0.8,True,1335.48,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1266.39,"The pitch and loudness of the speaker's voice are normal, with a steady speech rate.","{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch and loudness of the speaker's voice are normal, with a steady speech rate."",
+""confidence"": 0.8
+}"
+s111,audio/s111.wav,1056_IEO_DIS_LO.wav,disgust,Low,Female,1056,IEO,It's eleven o'clock.,2.602625,,193.4,-0.39,19.6,-185.3,2.13,-32.02,0.09,20.1,3.08,0.19,2,0.29,1198.3,neutral,False,0.8,True,1323.89,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1320.21,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s112,audio/s112.wav,1059_TSI_SAD_XX.wav,sad,Unspecified,Male,1059,TSI,The surface is slick.,2.168813,group_01,263.4,1.34,20.36,-384.7,4.55,-31.06,-0.04,16.1,2.52,-0.34,0,0.0,2773.6,neutral,False,0.8,True,1321.44,"The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1211.67,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s113,audio/s113.wav,1062_TIE_FEA_XX.wav,fear,Unspecified,Male,1062,TIE,That is exactly what happened.,3.203187,,142.3,0.0,10.16,67.7,1.72,-36.42,-0.68,15.39,2.97,0.08,3,0.76,1142.7,sad,False,0.8,True,1234.14,"The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness.","{""emotion"": ""sad"", ""evidence"": ""The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness."", ""confidence"": 0.8}",sad,False,0.8,True,1288.76,Monotone speech with a slight rise in pitch at the end of the sentence.,"{
+""emotion"": ""sad"",
+""evidence"": ""Monotone speech with a slight rise in pitch at the end of the sentence."",
+""confidence"": 0.8
+}"
+s114,audio/s114.wav,1082_IWW_NEU_XX.wav,neutral,Unspecified,Female,1082,IWW,I wonder what this is about.,2.535875,,173.1,-0.6,26.5,-77.3,2.8,-32.02,0.09,22.08,2.3,-0.63,3,0.65,2104.5,neutral,True,0.7,True,1390.92,"The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate."", ""confidence"": 0.7}",neutral,True,0.8,True,1197.57,The pitch is steady and the speech rate is moderate.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The pitch is steady and the speech rate is moderate."",
+""confidence"": 0.8
+}"
+s115,audio/s115.wav,1066_IEO_HAP_MD.wav,happy,Medium,Male,1066,IEO,It's eleven o'clock.,1.835187,,119.2,-0.25,3.04,-3.3,0.73,-33.56,-0.34,16.17,1.76,-1.06,3,0.7,1223.6,neutral,False,0.8,True,1328.73,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1213.13,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s116,audio/s116.wav,1085_IWW_NEU_XX.wav,neutral,Unspecified,Male,1085,IWW,I wonder what this is about.,2.402375,,101.5,-0.45,13.0,4.8,2.57,-38.68,-0.95,13.17,1.42,-1.38,1,0.26,1816.4,neutral,True,0.8,True,1331.58,"The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,True,0.8,True,1136.92,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s117,audio/s117.wav,1082_IEO_SAD_LO.wav,sad,Low,Female,1082,IEO,It's eleven o'clock.,1.901875,,188.1,-0.44,8.38,-100.0,1.27,-39.97,-1.09,13.65,3.97,1.12,0,0.0,1681.2,neutral,False,0.8,True,1361.8,"The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no noticeable changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,False,0.8,True,1374.58,The speaker's tone is neutral and there is no significant variation in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there is no significant variation in pitch or loudness."",
+""confidence"": 0.8
+}"
+s118,audio/s118.wav,1059_TSI_ANG_XX.wav,anger,Unspecified,Male,1059,TSI,The surface is slick.,2.06875,group_01,287.4,1.6,7.3,30.3,1.42,-17.37,1.59,20.46,3.55,0.63,0,0.0,2810.7,neutral,False,0.8,True,1264.9,"The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate."", ""confidence"": 0.8}",fear,False,0.8,True,1146.54,Rising pitch and urgency in speech,"{
+""emotion"": ""fear"",
+""evidence"": ""Rising pitch and urgency in speech"",
+""confidence"": 0.8
+}"
+s119,audio/s119.wav,1010_TIE_NEU_XX.wav,neutral,Unspecified,Female,1010,TIE,That is exactly what happened.,2.635937,,185.0,-0.47,19.43,-91.7,1.48,-37.69,-0.75,11.44,3.39,0.51,0,0.0,1441.1,neutral,True,0.8,True,1345.73,"The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate.","{""emotion"": ""neutral"", ""evidence"": ""The speaker's voice has a steady pitch and rhythm, with no significant changes in loudness or speech rate."", ""confidence"": 0.8}",neutral,True,0.8,True,1376.42,Monotone speech with no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""Monotone speech with no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"
+s120,audio/s120.wav,1088_IEO_SAD_LO.wav,sad,Low,Male,1088,IEO,It's eleven o'clock.,2.402375,,60.0,-0.91,0.0,-0.0,0.0,-44.51,-1.64,5.87,4.9,1.9,2,0.35,1049.6,sad,True,0.8,True,1236.46,"The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness.","{""emotion"": ""sad"", ""evidence"": ""The speaker's voice has a low pitch and slow rhythm, indicating a sense of sadness."", ""confidence"": 0.8}",neutral,False,0.8,True,1374.01,The speaker's tone is neutral and there are no significant changes in pitch or loudness.,"{
+""emotion"": ""neutral"",
+""evidence"": ""The speaker's tone is neutral and there are no significant changes in pitch or loudness."",
+""confidence"": 0.8
+}"

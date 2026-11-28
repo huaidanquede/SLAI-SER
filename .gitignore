@@ -1,2 +1,5 @@
 .env
 .env.txt
+/data/cremad_eval_120_balanced/audio/
+/results_v3/ref_audio/
+/scripts/__pycache__/
